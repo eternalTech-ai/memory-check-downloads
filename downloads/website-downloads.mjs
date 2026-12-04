@@ -9,8 +9,9 @@ const PACKAGES = {
 };
 
 export function resolveCatalog(catalog) {
+  const tagVersion = /^v(\d+\.\d+\.\d+)(?:-(?:preview|beta|rc)\.\d+)?$/.exec(catalog?.tag ?? "")?.[1];
   if (!catalog || !/^\d+\.\d+\.\d+$/.test(catalog.version) ||
-      catalog.tag !== `v${catalog.version}-preview.1` || !Array.isArray(catalog.assets)) {
+      tagVersion !== catalog.version || !Array.isArray(catalog.assets)) {
     throw new Error("Download catalog is unavailable.");
   }
   const packages = Object.fromEntries(Object.entries(PACKAGES).map(([id, definition]) => {

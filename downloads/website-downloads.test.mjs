@@ -8,6 +8,12 @@ test("resolves all three primary installers in the promoted catalog",()=>{
   assert.equal(result.version,current.version);
   assert.deepEqual(Object.keys(result.packages),["windows","macArm","macIntel"]);
 });
+test("the same website helper accepts a later stable release tag",()=>{
+  const stable=structuredClone(current);
+  stable.tag=`v${stable.version}`;stable.prerelease=false;
+  stable.assets=stable.assets.map(asset=>({...asset,url:asset.url.replace(current.tag,stable.tag)}));
+  assert.equal(resolveCatalog(stable).preview,false);
+});
 test("rejects off-repository URLs, versions, duplicate packages and invalid hashes",()=>{
   for(const mutate of [c=>{c.assets[0].url="https://attacker.example/download.exe";},c=>{c.version="99.0.0";},c=>{c.assets.push(c.assets[0]);},c=>{c.assets[0].sha256="bad";}]){
     const copy=structuredClone(current);mutate(copy);assert.throws(()=>resolveCatalog(copy));
