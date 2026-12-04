@@ -4,9 +4,9 @@ These packages are for testing. Windows is unsigned. Mac apps use ad-hoc signatu
 
 ## Choose one installer
 
-- Windows x64: `Memory.Check_0.15.1_x64-setup.exe` — guided setup.
-- Mac Apple Silicon (Apple M1, M2 or another M-series chip): `Memory-Check_0.15.1_apple-silicon.pkg` — guided setup. The aarch64 DMG is an alternative.
-- Mac Intel: `Memory-Check_0.15.1_intel.pkg` — guided setup. The x64 DMG is an alternative.
+- Windows x64: `Memory.Check_0.15.2_x64-setup.exe` — guided setup.
+- Mac Apple Silicon (Apple M1, M2 or another M-series chip): `Memory-Check_0.15.2_apple-silicon.pkg` — guided setup. The aarch64 DMG is an alternative.
+- Mac Intel: `Memory-Check_0.15.2_intel.pkg` — guided setup. The x64 DMG is an alternative.
 
 On a Mac, open Apple menu → About This Mac. **Chip: Apple M…** means Apple Silicon; **Processor: Intel** means Intel. Install either the PKG or the DMG for your architecture, not both. With a DMG, copy Memory Check to Applications before launching it.
 
@@ -28,7 +28,7 @@ The release notes list the exact source revision and platform CI results. CI che
 
 ## Later versions
 
-This version has no automatic app updater. A website link does not add one. Install a later qualified package manually; keep workspace data and source permissions when upgrading. A future updater needs its own verified release feed and signed update artifacts.
+In Settings → Updates, use Check now or enable Check automatically for daily checks. On 0.15.2, download and installation require confirmation; fully automatic installation is planned for 0.15.3. Updates preserve saved data, permissions and the local AI pack. Versions without an updater need one manual upgrade. An app that cannot start may require installer repair. Normal Windows uninstall retains saved data and model files; use the application privacy controls for explicit data deletion.
 
 ---
 
@@ -38,4 +38,4 @@ Scegli **Windows x64**, **Mac Apple Silicon** oppure **Mac Intel**. Sul Mac cont
 
 Apri l'app, controlla le cartelle trovate ed autorizza solo quelle volute. L'AI locale è facoltativa: se la abiliti, l'app scarica modello (circa 5,7 GB) e runtime. Guarda avanzamento e stato in Settings → Local AI. Non serve installare llama a parte. Attendi che il modello risulti avviato e che il numero di elementi esaminati aumenti.
 
-ChatGPT e Claude sul web si importano da export JSON/ZIP guidati, senza sincronizzazione automatica dell'account. Questi installer sono candidati di sviluppo, non ancora firmati/notarizzati per una distribuzione senza avvisi. Mantieni attive le protezioni del sistema. Gli aggiornamenti dell'app sono manuali in questa versione.
+ChatGPT e Claude sul web si importano da export JSON/ZIP guidati, senza sincronizzazione automatica dell'account. Questi installer sono candidati di sviluppo, non ancora firmati/notarizzati per una distribuzione senza avvisi. Mantieni attive le protezioni del sistema. In Settings → Updates usa Check now oppure attiva i controlli giornalieri. Nella 0.15.2 conferma poi download e installazione della versione nuova; dati, autorizzazioni e pacchetto AI vengono conservati.

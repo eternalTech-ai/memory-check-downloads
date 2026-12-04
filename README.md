@@ -4,7 +4,7 @@ Official desktop installer distribution for Memory Check by Eternal Tech. This p
 
 ## Downloads
 
-No stable release is published here yet. Qualified test packages will be clearly marked as prereleases, with exact version, platform, SHA-256 checksums and test limitations. A successful build alone is not a completed release qualification.
+[Download Memory Check 0.15.2 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.2-preview.1). This is a temporary development preview for installation and update testing. All 13 public assets were anonymously downloaded and their SHA-256 values verified. The newer 0.15.3 is being qualified separately.
 
 Choose the package for your computer:
 
@@ -22,4 +22,4 @@ Development packages may be unsigned (Mac app ad-hoc, PKG unsigned and not notar
 
 The Eternal Tech and AGVM websites can link to the same versioned release assets in this repository. Users should not need a GitHub account to download public release assets. Private Actions artifacts are temporary and are not the public download channel.
 
-The current desktop client does not implement automatic application updates. A future updater will require a verified HTTPS update manifest and signed update artifacts in addition to the download installers. No live updater feed is published here yet.
+Memory Check 0.15.2 supports optional automatic checks; download and installation require confirmation. In Settings → Updates, use Check now or enable automatic checks. The feed currently advertises 0.15.2, so no update is expected on that version until a higher verified version is published. See `CONNECTING-WEBSITES.md` for the feed and catalog contract.

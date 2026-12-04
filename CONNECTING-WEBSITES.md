@@ -16,10 +16,12 @@ The update-capable app is configured to read:
 
 This is a small JSON index served over GitHub HTTPS, not another application or service to buy. It lists the qualified version and per-platform signed update payloads. **Do not create a placeholder or publish a feed pointing at an unpublished draft.** The app publisher installs the feed only after packages, public downloads, signatures and hashes pass verification. Website deployment is independent of this endpoint.
 
-The first update-capable build is being qualified as 0.15.2. Older installers need one manual upgrade. In the new app, users can enable daily checks (initially off) or check manually. A download and an install/restart each require the user's action. The updater verifies package signatures and signed version; this signature does not replace Windows publisher signing or Apple notarization.
+0.15.2 supports optional daily checks; download and installation require confirmation. Fully automatic installation is planned for 0.15.3. Older non-updating installers need one manual upgrade. Signed version/payload verification is separate from Windows publisher signing and Apple notarization.
+
+After publication, the publisher also places `DOWNLOADS.json` at `downloads/current.json` on this repository's main branch. The website can use that stable catalog URL to display the exact versioned installer URLs; the app's `updates/latest.json` is a different schema. Never publish either pointer before public package verification.
 
 For Mac, updater `.app.tar.gz` files are for the app's update mechanism. The website's ordinary install choices remain PKG and DMG. The optional local AI is downloaded separately inside the app after consent, not through these website installer links.
 
 ## Current publication state
 
-The repository exists. Packages and the update feed must be considered unavailable until an actual published release and its verification receipts are present. Do not advertise a live download based only on a draft release or a passing build.
+0.15.2-preview.1 is published for Windows x64, Mac Apple Silicon and Mac Intel. All 13 assets were downloaded anonymously and checked against the locally verified originals before publishing the feed and catalog. The feed initially advertises 0.15.2; clients on that version correctly show no newer update until the qualified 0.15.3 replaces the feed.
