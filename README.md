@@ -23,3 +23,5 @@ Development packages may be unsigned (Mac app ad-hoc, PKG unsigned and not notar
 The DeTwin and Eternal Tech websites can link to the same versioned release assets in this repository. Users should not need a GitHub account to download public release assets. Private Actions artifacts are temporary and are not the public download channel.
 
 Memory Check 0.15.3 supports optional automatic checks and a separate opt-in for automatic installation. In Settings → Updates, use Check for updates or enable your preferred automatic update choices. Existing 0.15.2 clients can check, download, then install and restart while retaining their data. See `CONNECTING-WEBSITES.md` for the feed and catalog contract.
+
+The published Windows 0.15.2 → 0.15.3 in-app update, fresh all-history setup and normal uninstall/reinstall passed on a disposable account. Recorded chats, source grants, protected key and authored cache/source-file fingerprints were retained. Mac PKG/DMG launch and isolated signed-update replacement passed separately on both architectures.

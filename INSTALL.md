@@ -71,3 +71,5 @@ On Windows, run the current guided installer with the same account. The installe
 On Mac, use the PKG for your architecture and open **/Applications/Memory Check.app**. Recognized, validly signed older DeTwin app bundles at the known Applications locations are archived outside Applications. Other arbitrary copies are retained for review. Replace an old Dock shortcut with the installed Applications copy. A DMG is an alternative copy-to-Applications route and does not run the PKG retirement hook.
 
 A normal update or reinstall retains chats, results, folder grants, models and preferences. Reinstalling the program is different from erasing its saved workspace. Original Claude/Codex histories are never deleted by these installers. Do not delete the vault key to retry setup.
+
+If Updates reports “Wait a moment before trying the update again”, the workspace was busy and installation did not start. Wait briefly, choose Retry update check, then Download update and Install and restart. Do not delete saved data or the vault key to retry.
