@@ -1,0 +1,13 @@
+<!-- Copy into the DeTwin/Eternal Tech product page. Host the module on that site. -->
+<section id="memory-check-downloads" aria-label="Download Memory Check">
+  <p data-memory-check-version aria-live="polite">Download Memory Check</p>
+  <a data-memory-check-download="windows" href="https://github.com/eternalTech-ai/memory-check-downloads/releases">Windows installers</a>
+  <a data-memory-check-download="macArm" href="https://github.com/eternalTech-ai/memory-check-downloads/releases">Mac Apple Silicon installers</a>
+  <a data-memory-check-download="macIntel" href="https://github.com/eternalTech-ai/memory-check-downloads/releases">Mac Intel installers</a>
+  <p>Mac: choose Apple Silicon for an Apple M-series chip, or Intel for an Intel processor.</p>
+  <p>Preview packages are not yet signed/notarized by Windows or Apple. The optional local AI downloads inside Memory Check after consent.</p>
+</section>
+<script type="module">
+  import { connectDownloads } from "./website-downloads.mjs";
+  connectDownloads(document.getElementById("memory-check-downloads"));
+</script>

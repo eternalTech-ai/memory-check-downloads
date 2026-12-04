@@ -2,6 +2,12 @@
 
 Official desktop installer distribution for Memory Check by Eternal Tech. This public repository contains download documentation and release assets only; the application source remains private.
 
+## Website buttons that follow the current version
+
+DeTwin and Eternal Tech can host [the small website helper](downloads/website-downloads.mjs) and adapt [the HTML example](downloads/website-example.html). It reads the stable [download catalog](downloads/current.json) when the page loads and sets the three Windows/Apple Silicon/Intel buttons to the exact promoted installer URLs. A future catalog promotion updates both sites without editing version numbers in their pages. The sites must permit the HTTPS catalog in their Content Security Policy. Host the JavaScript on the website; a raw GitHub text response is not a JavaScript module CDN.
+
+The helper validates package version, repository URL, hashes and platform entries before changing buttons. If the catalog cannot be loaded, the ordinary release-page links remain available. No GitHub token or account is required. Fixed versioned links remain fixed; they do not automatically follow new versions. Updater manifests and website catalogs have different schemas.
+
 ## Downloads
 
 [Download Memory Check 0.15.4 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.4-preview.1). This is a temporary development preview for installation and update testing. All 13 public assets were anonymously downloaded and their SHA-256 values verified. Adds a user-started whole-computer history search with progress, stop, result review and source consent, alongside manual folder connections and recorded-message dates.
