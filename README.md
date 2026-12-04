@@ -10,7 +10,7 @@ The helper validates package version, repository URL, hashes and platform entrie
 
 ## Downloads
 
-[Download Memory Check 0.15.4 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.4-preview.1). This is a temporary development preview for installation and update testing. All 13 public assets were anonymously downloaded and their SHA-256 values verified. Adds a user-started whole-computer history search with progress, stop, result review and source consent, alongside manual folder connections and recorded-message dates.
+[Download Memory Check 0.15.5 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.5-preview.1). This is a development preview. All 13 public assets were anonymously downloaded and their SHA-256 values verified. Restores cumulative estimated rework value, time, chats, tokens and answer-review summaries in Home, with graphical findings and evidence drawers. Fixes model-filter attribution, encrypted overview caching, settings delays and GPU startup slot validation. Whole-computer search and manual folder connections remain available.
 
 Choose the package for your computer:
 
@@ -28,7 +28,7 @@ Development packages may be unsigned (Mac app ad-hoc, PKG unsigned and not notar
 
 The DeTwin and Eternal Tech websites can link to the same versioned release assets in this repository. Users should not need a GitHub account to download public release assets. Private Actions artifacts are temporary and are not the public download channel.
 
-Memory Check 0.15.4 supports optional automatic checks and a separate opt-in for automatic installation. In Settings → Updates, use Check for updates or enable your preferred automatic update choices. Existing 0.15.2 clients can check, download, then install and restart while retaining their data. See `CONNECTING-WEBSITES.md` for the feed and catalog contract.
+Memory Check 0.15.5 supports optional automatic checks and a separate opt-in for automatic installation. In Settings → Updates, use Check for updates or enable your preferred automatic update choices. Existing 0.15.2 clients can check, download, then install and restart while retaining their data. See `CONNECTING-WEBSITES.md` for the feed and catalog contract.
 
 The published Windows 0.15.2 → 0.15.3 in-app update, fresh all-history setup and normal uninstall/reinstall passed on a disposable account. Recorded chats, source grants, protected key and authored cache/source-file fingerprints were retained. Mac PKG/DMG launch and isolated signed-update replacement passed separately on both architectures.
 

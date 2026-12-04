@@ -4,9 +4,9 @@ These packages are for testing. Windows is unsigned. Mac apps use ad-hoc signatu
 
 ## Choose one installer
 
-- Windows x64: `Memory.Check_0.15.4_x64-setup.exe` — guided setup.
-- Mac Apple Silicon (Apple M1, M2 or another M-series chip): `Memory-Check_0.15.4_apple-silicon.pkg` — guided setup. The aarch64 DMG is an alternative.
-- Mac Intel: `Memory-Check_0.15.4_intel.pkg` — guided setup. The x64 DMG is an alternative.
+- Windows x64: `Memory.Check_0.15.5_x64-setup.exe` — guided setup.
+- Mac Apple Silicon (Apple M1, M2 or another M-series chip): `Memory-Check_0.15.5_apple-silicon.pkg` — guided setup. The aarch64 DMG is an alternative.
+- Mac Intel: `Memory-Check_0.15.5_intel.pkg` — guided setup. The x64 DMG is an alternative.
 
 On a Mac, open Apple menu → About This Mac. **Chip: Apple M…** means Apple Silicon; **Processor: Intel** means Intel. Install either the PKG or the DMG for your architecture, not both. With a DMG, copy Memory Check to Applications before launching it.
 
@@ -40,7 +40,7 @@ The release notes list the exact source revision and platform CI results. CI che
 
 ## Later versions
 
-In Settings → Updates, use Check for updates or enable Check automatically for daily checks. On 0.15.4, automatic installation is a separate optional choice. Otherwise choose Download update and then Install and restart. Existing 0.15.2 clients confirm their first upgrade manually. Updates preserve saved data, permissions and the local AI pack. Versions without an updater need one manual upgrade. An app that cannot start may require installer repair. Normal Windows uninstall retains saved data and model files; use the application privacy controls for explicit data deletion.
+In Settings → Updates, use Check for updates or enable Check automatically for daily checks. On 0.15.5, automatic installation is a separate optional choice. Otherwise choose Download update and then Install and restart. Existing 0.15.2 clients confirm their first upgrade manually. Updates preserve saved data, permissions and the local AI pack. Versions without an updater need one manual upgrade. An app that cannot start may require installer repair. Normal Windows uninstall retains saved data and model files; use the application privacy controls for explicit data deletion.
 
 ---
 
@@ -50,7 +50,7 @@ Scegli **Windows x64**, **Mac Apple Silicon** oppure **Mac Intel**. Sul Mac cont
 
 Apri l'app, controlla le cartelle trovate ed autorizza solo quelle volute. L'AI locale è facoltativa: se la abiliti, l'app scarica modello (circa 5,7 GB) e runtime. Guarda avanzamento e stato in Settings → Local AI. Non serve installare llama a parte. Attendi che il modello risulti avviato e che il numero di elementi esaminati aumenti.
 
-ChatGPT e Claude sul web si importano da export JSON/ZIP guidati, senza sincronizzazione automatica dell'account. Questi installer sono candidati di sviluppo, non ancora firmati/notarizzati per una distribuzione senza avvisi. Mantieni attive le protezioni del sistema. In Settings → Updates usa Check for updates oppure attiva i controlli giornalieri. Nella 0.15.4 puoi scegliere separatamente l’installazione automatica; altrimenti conferma download e installazione. Dalla 0.15.2 conferma il primo aggiornamento. Dati, autorizzazioni e pacchetto AI vengono conservati.
+ChatGPT e Claude sul web si importano da export JSON/ZIP guidati, senza sincronizzazione automatica dell'account. Questi installer sono candidati di sviluppo, non ancora firmati/notarizzati per una distribuzione senza avvisi. Mantieni attive le protezioni del sistema. In Settings → Updates usa Check for updates oppure attiva i controlli giornalieri. Nella 0.15.5 puoi scegliere separatamente l’installazione automatica; altrimenti conferma download e installazione. Dalla 0.15.2 conferma il primo aggiornamento. Dati, autorizzazioni e pacchetto AI vengono conservati.
 
 ## Missing recent chats or multiple Claude folders
 
@@ -74,7 +74,7 @@ A normal update or reinstall retains chats, results, folder grants, models and p
 
 If Updates reports “Wait a moment before trying the update again”, the workspace was busy and installation did not start. Wait briefly, choose Retry update check, then Download update and Install and restart. Do not delete saved data or the vault key to retry.
 
-## Search beyond the usual folders (0.15.4)
+## Search beyond the usual folders (0.15.5)
 
 Open Connections → Search this computer → Start computer search. This searches accessible connected local drives and nested folders, including Downloads, Documents, hidden profiles and unpacked backups. It recognizes compatible Claude Code/Codex JSONL headers and named Codex history databases, including arbitrarily named containing folders. It does not import ZIP archives as live folders; use Import a web chat export for supported cloud exports.
 

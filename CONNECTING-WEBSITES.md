@@ -14,7 +14,7 @@ DeTwin and Eternal Tech are the user-facing download pages. GitHub Releases stor
 
 Use three primary buttons: Windows x64, Mac Apple Silicon PKG and Mac Intel PKG. DMGs are optional alternatives. The catalog has an `assets` array with `name`, `url`, `bytes` and `sha256`; identify the three primary packages by the filename suffixes `_x64-setup.exe`, `_apple-silicon.pkg` and `_intel.pkg`. Display its `version` and preview/signing state. The updater `.app.tar.gz` and `.sig` files are not ordinary website installer buttons.
 
-In the current app, users enable **Settings → Updates → Check automatically** once for startup/daily checks. **Download and install automatically** is a separate 0.15.4 opt-in and may restart the app. Both start off. The app must be running, normally or in its opted-in background mode; a fully closed app cannot check. A manual **Check for updates** is available. These requests do not upload chats or history-folder paths.
+In the current app, users enable **Settings → Updates → Check automatically** once for startup/daily checks. **Download and install automatically** is a separate 0.15.5 opt-in and may restart the app. Both start off. The app must be running, normally or in its opted-in background mode; a fully closed app cannot check. A manual **Check for updates** is available. These requests do not upload chats or history-folder paths.
 
 This layout is supported by [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) and the [Tauri updater's static JSON support and mandatory package signatures](https://v2.tauri.app/plugin/updater/). No private GitHub token belongs in the website or desktop app.
 
@@ -26,7 +26,7 @@ The update-capable app is configured to read:
 
 This is a small JSON index served over GitHub HTTPS, not another application or service to buy. It lists the qualified version and per-platform signed update payloads. **Do not create a placeholder or publish a feed pointing at an unpublished draft.** The app publisher installs the feed only after packages, public downloads, signatures and hashes pass verification. Website deployment is independent of this endpoint.
 
-0.15.4 supports optional daily checks and separately opted-in automatic download, installation and restart. Without that opt-in, download and installation require confirmation. Existing 0.15.2 clients confirm their first upgrade manually. Older non-updating installers need one manual upgrade. Signed version/payload verification is separate from Windows publisher signing and Apple notarization.
+0.15.5 supports optional daily checks and separately opted-in automatic download, installation and restart. Without that opt-in, download and installation require confirmation. Existing 0.15.2 clients confirm their first upgrade manually. Older non-updating installers need one manual upgrade. Signed version/payload verification is separate from Windows publisher signing and Apple notarization.
 
 After publication, the publisher also places `DOWNLOADS.json` at `downloads/current.json` on this repository's main branch. The website can use that stable catalog URL to display the exact versioned installer URLs; the app's `updates/latest.json` is a different schema. Never publish either pointer before public package verification.
 
@@ -34,14 +34,14 @@ Stable website catalog: [downloads/current.json](https://raw.githubusercontent.c
 
 For a static website, use these exact versioned links:
 
-- [Windows x64 setup](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory.Check_0.15.4_x64-setup.exe)
-- [Mac Apple Silicon PKG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory-Check_0.15.4_apple-silicon.pkg)
-- [Mac Intel PKG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory-Check_0.15.4_intel.pkg)
-- [Mac Apple Silicon DMG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory.Check_0.15.4_aarch64.dmg)
-- [Mac Intel DMG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory.Check_0.15.4_x64.dmg)
+- [Windows x64 setup](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.5-preview.1/Memory.Check_0.15.5_x64-setup.exe)
+- [Mac Apple Silicon PKG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.5-preview.1/Memory-Check_0.15.5_apple-silicon.pkg)
+- [Mac Intel PKG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.5-preview.1/Memory-Check_0.15.5_intel.pkg)
+- [Mac Apple Silicon DMG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.5-preview.1/Memory.Check_0.15.5_aarch64.dmg)
+- [Mac Intel DMG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.5-preview.1/Memory.Check_0.15.5_x64.dmg)
 
 For Mac, updater `.app.tar.gz` files are for the app's update mechanism. The website's ordinary install choices remain PKG and DMG. The optional local AI is downloaded separately inside the app after consent, not through these website installer links.
 
 ## Current publication state
 
-0.15.4-preview.1 is published for Windows x64, Mac Apple Silicon and Mac Intel. All 13 assets were downloaded anonymously and checked against the locally verified originals before publishing the feed and catalog. The feed advertises 0.15.4. Existing update-capable clients can discover the selected version; clients already on 0.15.4 correctly show no newer published update. The new computer-search feature is available in Connections after upgrading.
+0.15.5-preview.1 is published for Windows x64, Mac Apple Silicon and Mac Intel. All 13 assets were downloaded anonymously and checked against the locally verified originals before publishing the feed and catalog. The feed advertises 0.15.5. Existing update-capable clients can discover the selected version; clients already on 0.15.5 correctly show no newer published update. The Home, filter, saved-overview and Local AI startup fixes are available after upgrading; computer search remains in Connections.
