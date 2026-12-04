@@ -1,19 +1,19 @@
 {
-  "version": "0.15.3",
+  "version": "0.15.4",
   "notes": "Development preview for testing. Windows unsigned; Mac app ad-hoc, PKG unsigned and not notarized. Update signatures verify package authenticity and version; they do not replace OS publisher signing. Installer CI does not qualify physical-Mac inference or suspend/resume.",
-  "pub_date": "2026-12-04T15:07:01.537449+00:00",
+  "pub_date": "2026-12-04T18:32:19.220180+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.3-preview.1/Memory.Check_0.15.3_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVmhHT1c5dGczcEl5T2oxYXlmdkhtS1gzMXVzeDNPMlVuQjF5ZGlsU1FYb0RhMFdFSy9GNkJmSDkxTEhLTEl4R0x3WTBIbkw3eFdFcnRmdFprQ2twMnBZeXpoSjBOVlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2ODIxCWZpbGU6TWVtb3J5LkNoZWNrXzAuMTUuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4zClV5U3FwSlp2ZnZYL0NBbVlpcmhYOFF6aVROU2dmRjA0cExPa0NlS1E3Q3ZpVVl1ZlYxVERlZ3JTdnBnRURzYTdjWGhzWEdGT0U0L0lIMldCemhpNER3PT0K"
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory.Check_0.15.4_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVmhHT1c5dGczcEltZ2pPY2d1U3l2SS9PcTI2UDg1VS93UE0wQkhQU2E4RG40cTMyck1pMnRTRHdEbUd1RU93Q0xFK0hkZXU0bjJDR0o3aTZFTGVCcHp1cmQ1dnFVMWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5MTM4CWZpbGU6TWVtb3J5LkNoZWNrXzAuMTUuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS40CkdDZUI1cGE2dENsODZBa3l0TDRRTGJFaldIZXhBcE54cUNMeHRtdnBRSGR1NzEvamhsc2pKMnE1Uy96MURKY3VnbklCYVBGRXo4VHhnVFlIZTJIRkJBPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.3-preview.1/Memory-Check_0.15.3_apple-silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVmhHT1c5dGczcElOMGt3YzV3eGMzWFpETVhmejAzNGpNdDdEdEJ6UWVSMVJLelZDdUd3NHJjTk5ucmZtUm1vdDRrMHpxa21Dd1R2TXY5REFEV1l2RmlBaU5pSnRONGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2ODIxCWZpbGU6TWVtb3J5LUNoZWNrXzAuMTUuM19hcHBsZS1zaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE1LjMKekNjOFdWUTFBVEJ3b1g2VzU4ZjhDUVZIZWw3V2FxN2tZNUVZb3dRRnBvL0x0SlBXNkd5UjJYMzkvMnQzcWZhME42M01aaThjOGQwclF3ZzZHc3ZtQXc9PQo="
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory-Check_0.15.4_apple-silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVmhHT1c5dGczcE95ZGludjJDeWVjLzNhVVAxTjdDU0ZFTWwvNDhMcmdkeDcwZEZjQ29mTXBWbUd4d2V0OEt4VERwUS9zMHF3UXhQV3pOMDM5NEU5Q0VaQ0ZDMTRlNEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5MTM5CWZpbGU6TWVtb3J5LUNoZWNrXzAuMTUuNF9hcHBsZS1zaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE1LjQKTnBHd1FSanBMRVdOSGU5SlU5aGdtSXQvSk9CUUVXdnZNNjB2alpNL1VmUUZTOU1BQ1cvUUQ0dXNOK3NCeUQ4dDNRWi93WXN5RElla1Bhc1drVGt0Q1E9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.3-preview.1/Memory-Check_0.15.3_intel.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVmhHT1c5dGczcE9kcFlpOGhaT21DeWR0R0lrSG9tNEtLTXh6R2RleG56dFN5aXdkdTRReERwTFQvVDhrd1ZQbVNZdk5aRUlkU2JpZVozdWNPbURpK25CMGtSSUlaYUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2ODIxCWZpbGU6TWVtb3J5LUNoZWNrXzAuMTUuM19pbnRlbC5hcHAudGFyLmd6CXZlcnNpb246MC4xNS4zCmdUS0pxZmlBc2pQNG9RcjZNSEJmNkxTOUdMTVpLbG9FYkpqSExVRWlvU2Q5eE9NL29hbDZjNUd4RkFoVUtFWGdRQ3dyWS9kZ09yLzB0Z1FhS1V0WkNRPT0K"
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.4-preview.1/Memory-Check_0.15.4_intel.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVmhHT1c5dGczcE1udUJPTHRuSGZjK0sweTdzdkkxSXdjNDMzTE54OUVieVIrSmQ5eUlBU0VQeXN3TzBCSjRweW1iUmVhaXBFdDdEMzJZS3lqeDF6OFZvOUxlNEdwWndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5MTM5CWZpbGU6TWVtb3J5LUNoZWNrXzAuMTUuNF9pbnRlbC5hcHAudGFyLmd6CXZlcnNpb246MC4xNS40CmVxbzMyN2ZhTFprWXo0ZW5CWFhpQkl0SUhENEZFS05od3R2cUFBdnpPLzFLSmRTTzZ0NndrZjN5OWY5d3piR2hUN2lwRFkyUXMyNm1PbzBQRWhCNkFRPT0K"
     }
   }
 }
