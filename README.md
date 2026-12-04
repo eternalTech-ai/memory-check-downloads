@@ -4,7 +4,7 @@ Official desktop installer distribution for Memory Check by Eternal Tech. This p
 
 ## Downloads
 
-[Download Memory Check 0.15.2 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.2-preview.1). This is a temporary development preview for installation and update testing. All 13 public assets were anonymously downloaded and their SHA-256 values verified. The newer 0.15.3 is being qualified separately.
+[Download Memory Check 0.15.3 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.3-preview.1). This is a temporary development preview for installation and update testing. All 13 public assets were anonymously downloaded and their SHA-256 values verified. Includes direct Connections access, custom history folders and clear per-folder history dates.
 
 Choose the package for your computer:
 
@@ -20,6 +20,6 @@ Development packages may be unsigned (Mac app ad-hoc, PKG unsigned and not notar
 
 ## Website integration
 
-The Eternal Tech and AGVM websites can link to the same versioned release assets in this repository. Users should not need a GitHub account to download public release assets. Private Actions artifacts are temporary and are not the public download channel.
+The DeTwin and Eternal Tech websites can link to the same versioned release assets in this repository. Users should not need a GitHub account to download public release assets. Private Actions artifacts are temporary and are not the public download channel.
 
-Memory Check 0.15.2 supports optional automatic checks; download and installation require confirmation. In Settings → Updates, use Check now or enable automatic checks. The feed currently advertises 0.15.2, so no update is expected on that version until a higher verified version is published. See `CONNECTING-WEBSITES.md` for the feed and catalog contract.
+Memory Check 0.15.3 supports optional automatic checks and a separate opt-in for automatic installation. In Settings → Updates, use Check for updates or enable your preferred automatic update choices. Existing 0.15.2 clients can check, download, then install and restart while retaining their data. See `CONNECTING-WEBSITES.md` for the feed and catalog contract.
