@@ -42,16 +42,6 @@ The release notes list the exact source revision and platform CI results. CI che
 
 In Settings → Updates, use Check for updates or enable Check automatically for daily checks. On 0.15.6, automatic installation is a separate optional choice. Otherwise choose Download update and then Install and restart. Existing 0.15.2 clients confirm their first upgrade manually. Updates preserve saved data, permissions and the local AI pack. Versions without an updater need one manual upgrade. An app that cannot start may require installer repair. Normal Windows uninstall retains saved data and model files; use the application privacy controls for explicit data deletion.
 
----
-
-## Istruzioni rapide in italiano
-
-Scegli **Windows x64**, **Mac Apple Silicon** oppure **Mac Intel**. Sul Mac controlla menu Apple → Informazioni su questo Mac: Chip Apple M… = Apple Silicon; Processore Intel = Intel. Per un'installazione guidata usa il PKG della tua architettura; il DMG è un'alternativa, non un secondo passaggio.
-
-Apri l'app, controlla le cartelle trovate ed autorizza solo quelle volute. L'AI locale è facoltativa: se la abiliti, l'app scarica modello (circa 5,7 GB) e runtime. Guarda avanzamento e stato in Settings → Local AI. Non serve installare llama a parte. Attendi che il modello risulti avviato e che il numero di elementi esaminati aumenti.
-
-Per le chat online, Connections → Browser conversations permette di salvare l'estensione preview e collegare una conversazione aperta in Chrome/Edge. Sono acquisiti i messaggi caricati nella pagina, senza ripetere l'export; non viene sincronizzato l'intero account. Gli export JSON/ZIP supportati restano disponibili per recuperare uno storico. Segui [la guida dell'estensione](BROWSER-CONNECTIONS.md). Questi installer sono preview di sviluppo, non ancora firmati/notarizzati per una distribuzione senza avvisi. Mantieni attive le protezioni del sistema. In Settings → Updates usa Check for updates oppure attiva i controlli giornalieri. Nella 0.15.6 puoi scegliere separatamente l’installazione automatica; altrimenti conferma download e installazione. Dalla 0.15.2 conferma il primo aggiornamento. Dati, autorizzazioni e pacchetto AI vengono conservati.
-
 ## Missing recent chats or multiple Claude folders
 
 Open **Connections**, always visible in the top bar. Every connected folder lists its full path, availability, collection state, last check and **Latest recorded message** date. A check performed today on an old archive does not mean newer account conversations are included.
@@ -81,7 +71,5 @@ Open Connections → Search this computer → Start computer search. This search
 The confirmation explains the small file-header reads: at most 64 KiB / 32 initial JSONL records or the format header of named Codex history databases. Discovery does not upload content or connect a new source. Progress lists checked folders/files and found locations. Stop search retains results already found. Review found folders opens the normal consent dialog; choose All if you want all available history, review the selected paths and explicitly authorize them.
 
 The search excludes system/virtual locations, symbolic links/reparse points and network/offline volumes. File permissions still apply, especially on Mac. Inaccessible folders, stopping or safety bounds (256 directory levels / 5,000 results) are reported as incomplete; no device-wide coverage guarantee is implied. Add history folder remains available for a specific missing location. Provider-cloud chats are not files on the computer. Use the browser extension preview for connected open conversations or a supported export for historical snapshots. The search runs while the app is open and is started by the user; it is not an always-on crawler.
-
-In italiano: Connections → Search this computer → Start computer search. Controlla avanzamento e cartelle escluse; con Review found folders scegli i risultati, imposta All e autorizza le cartelle. Non vengono collegate o importate in automatico. Chat online: estensione Chrome/Edge per conversazioni aperte e collegate, oppure export per uno storico supportato; non e' una sincronizzazione dell'intero account. Una ricerca interrotta o con cartelle non accessibili viene segnalata come incompleta.
 
 Folders already covered by an enabled connection for the same history format are excluded from new connection proposals, including nested session/archive directories. Other drives and sibling locations remain available. A disconnected location requires fresh consent to reconnect.
