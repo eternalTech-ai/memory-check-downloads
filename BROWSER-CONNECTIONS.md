@@ -2,6 +2,20 @@
 
 Memory Check now includes an **unpacked Chrome/Edge extension preview**. The app and extension stay in English. No GitHub token, cloud API key, account password or terminal setup is needed.
 
+## Guida rapida in italiano
+
+1. Installa Memory Check **0.15.6 o successiva**. Apri **Connections → Browser conversations** e premi **Save extension ZIP**.
+2. Estrai lo ZIP in una cartella permanente. In Chrome apri `chrome://extensions`, in Edge `edge://extensions`: abilita **Developer mode**, scegli **Load unpacked** e seleziona la cartella che contiene `manifest.json`.
+3. Torna in Memory Check, scegli il provider, leggi e seleziona il consenso, quindi premi **Enable ChatGPT**, **Enable Claude** o il pulsante del provider scelto.
+4. Apri sul sito una conversazione salvata, clicca l'icona dell'estensione e **Connect this conversation**. Memory Check deve essere in esecuzione. I nuovi messaggi caricati in quella conversazione vengono acquisiti senza nuovi export.
+5. Controlla stato, ultimo aggiornamento e conteggi nell'app. Per un'altra conversazione o un altro account collega nuovamente la pagina; per account diversi usa profili browser separati.
+
+**Storico:** il login non collega automaticamente tutto l'account. Per acquisire una vecchia chat bisogna aprirla e caricarne i messaggi; i siti possono mostrare solo una parte dello storico. L'importazione degli export supportati resta disponibile per gli archivi storici. Usa **All time** quando il sito non fornisce la data originale.
+
+**Compatibilità:** ChatGPT, Claude e Microsoft Copilot consumer hanno lettori dedicati in preview. Altri cinque lettori sono sperimentali. GitHub Copilot negli editor/CLI, Microsoft 365 Copilot, Safari e Firefox non sono coperti da questa estensione. Le verifiche con account reali dei provider restano da completare: i test dei lettori usano pagine di esempio e il trasporto locale è verificato separatamente.
+
+Lo ZIP è una preview da caricare manualmente, non un'estensione già pubblicata negli store. Anche quando il desktop si aggiorna automaticamente, questa cartella va sostituita e ricaricata con **Reload**. Il testo osservato non espone contesto nascosto, costi/token reali, allegati o strumenti interni del provider; i verdetti AI che richiedono queste prove non vengono eseguiti sulle sole osservazioni browser.
+
 ## Connect an open conversation
 
 1. Install Memory Check **0.15.6** and open **Connections → Browser conversations**.
