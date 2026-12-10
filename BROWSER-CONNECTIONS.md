@@ -1,40 +1,30 @@
-# Browser conversations — 0.15.6 preview
+# Connect browser chats
 
-Memory Check now includes an **unpacked Chrome/Edge extension preview**. The app and extension stay in English. No GitHub token, cloud API key, account password or terminal setup is needed.
+## Set up Chrome or Edge
 
-## Connect an open conversation
+1. In Memory Check’s first run, choose **AI websites** or **Both** and allow website chats. If you have already set up the app, use **Overview → Open browser setup** when shown, or **Connections → Browser chats**.
+2. Select **Open Chrome extensions** or **Open Edge extensions** in Memory Check using your usual AI browser profile. This opens the extensions page and copies the app’s extension folder path.
+3. Turn on **Developer mode** and select **Load unpacked**. In the folder picker, press **Alt+D** on Windows or **Command+Shift+G** on Mac, paste the path, and press Enter or Return. Select the folder. If Memory Check is already listed, switch it on and use **Reload** on its card.
+4. Open an AI chat in the same signed-in browser profile or refresh a chat that is already open. Memory Check shows when the extension connects and when it saves the first chat.
 
-1. Install Memory Check **0.15.6 or later** and open **Connections → Browser conversations**.
-2. Save the extension ZIP using the button in that panel and extract it to a permanent folder.
-3. Open Chrome's `chrome://extensions` or Edge's `edge://extensions`, enable Developer mode, select **Load unpacked**, then choose the extracted folder containing `manifest.json`. Pin the extension if convenient. This is a developer preview, not a Store installation.
-4. In Memory Check's Browser conversations panel, choose a provider, review and select its consent checkbox, then press **Enable ChatGPT**, **Enable Claude** or the corresponding provider button. Enable only the providers you want to connect. The app registers the local browser bridge for this computer account.
-5. Open a saved conversation on the chosen service and click **Connect this conversation** in the extension. Keep Memory Check running. New stable messages loaded in that connected tab are recorded without repeated exports; other tabs are not read automatically.
-6. Watch the connection state, last observation, recorded/undated counts and omitted text in Memory Check. Use **All time** for messages whose original dates are unavailable. A failed connection is not proof of an empty history.
+If the extensions page does not open, enter `chrome://extensions` in Chrome or `edge://extensions` in Edge. Use **Copy folder path** in Memory Check to try the picker again.
 
-After navigating to another conversation or changing accounts, reconnect explicitly. Use separate browser profiles for different accounts. **Stop** in the extension stops new observations. Disconnecting a provider in Memory Check revokes access and removes its browser observations and derived results; that is a separate data-deletion action.
+## Save older chats
 
-## Compatibility
+- **ChatGPT and Claude online** can read the regular chats returned by the websites. Open each site while signed in, keep those tabs open and leave Memory Check running. The tabs can stay in the background. **View website scan** shows progress, any pause requested by the site and the number of chats saved.
+- **Cowork and other supported AI sites** save messages from conversations you open. For older data, go to **Connections → Import a web chat export**. ChatGPT and Claude support direct export import. Follow the in-app conversion instructions for other tools.
+- Use **All time** to include saved chats whose dates are unavailable. Check the saved and omitted counts if a conversation is incomplete. An observation can hold up to 256 messages, 32,768 characters per message and 384 KiB of text.
 
-| Service | Preview scope |
-| --- | --- |
-| ChatGPT, Claude, Microsoft Copilot on the consumer website | Dedicated browser adapters; real authenticated-site qualification remains pending |
-| Gemini, Grok, DeepSeek, Perplexity, Le Chat | Experimental browser adapters |
-| GitHub Copilot in an IDE/CLI, Microsoft 365 Copilot | Separate integrations are required; not supplied by the consumer Copilot adapter |
-| Safari, Firefox, provider desktop apps | Not supported by this browser preview |
-| Native Claude Code/Codex histories | Existing local-folder discovery, manual connections and richer analysis remain available |
+## After an update
 
-## What this preview can establish
+If you loaded the folder that Memory Check prepared, keep it in place. Open the extensions page and click **Reload** on the Memory Check card, then refresh any AI tabs already open. If you originally loaded an extracted ZIP, replace that folder’s files with the new ZIP before reloading.
 
-It captures rendered message text, conversation counts and repeated instructions. It cannot infer an account's full history, hidden context, real provider billing/token usage, attachments, actual tool execution or unexposed compactions. Full-context local-AI verdicts and file/tool-execution findings are not run on these text-only browser observations. The same dashboard distinguishes unavailable evidence instead of inventing zeros or dates.
+## Earlier previews
 
-To recover an older online conversation, open it and load its older messages, then connect it. Some services only render a subset even after scrolling; only what the page supplies can be captured. For account-wide historical snapshots, the supported export/import route remains available. Signing into a provider does not grant Memory Check an account-wide history API. Overlapping browser captures and exports are not automatically merged across accounts and can duplicate totals; the app warns when both source types are authorized.
+If your app only offers a ZIP in **Connections → Browser conversations**, save and extract it, then use **Load unpacked** to select the extracted folder that contains `manifest.json`. Enable each website in Memory Check. On versions with a **Connect this conversation** button in the browser extension, open a chat and use that button for each conversation you want to save.
 
-Each observation is bounded to 256 messages, 32,768 characters per message and 384 KiB of text. Omissions are reported. Conflicting branches replace the active snapshot rather than being blindly concatenated; up to eight encrypted revisions are retained.
+## Coverage and privacy
 
-## Local handling and updates
+Supported websites are ChatGPT, Claude, Microsoft Copilot’s consumer website, Gemini, Grok, DeepSeek, Perplexity and Le Chat. Local Claude Code and Codex chats use **Apps and folders**. Browser observations cover text that the website returns or displays. Estimates and reviews in Memory Check reflect the data it saved.
 
-The extension requests `activeTab`, `scripting`, `storage` and `nativeMessaging`; it has no persistent website permissions, cookies or browser-history access. No external network service is added. Conversation text is not stored in extension storage; accepted text is encrypted in Memory Check's local archive. Messages themselves can contain sensitive text: inspect what you connect. Redaction cannot guarantee removal of every secret.
-
-An ordinary desktop update or uninstall retains saved data and local AI files. The unpacked extension folder **does not update through the desktop updater**: save a newer ZIP, replace that extracted folder and use **Reload** on the extensions page. Chrome Web Store/Edge Add-ons distribution needs the publisher account, verified Store item identity and review; it is not published by this preview.
-
-The extension ID is pinned to the preview native-host allowlist. Do not edit the manifest key or register arbitrary extension IDs. Page-layout changes may require an adapter update; these adapters have authored DOM and real local transport tests, not a guarantee of every provider account or page variation.
+Memory Check checks desktop consent before saving a site’s chats and encrypts the saved text locally. Manage permissions under **Connections**, or pause new captures with **Read new chats** in **Settings → Data and privacy**.
