@@ -1,6 +1,6 @@
 # Install Memory Check
 
-Choose a release from the [official downloads](https://github.com/eternalTech-ai/memory-check-downloads/releases). The release page lists its version and signing status.
+Choose your Windows or Mac installer from the [official Memory Check 0.15.30 release](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.30-preview.1).
 
 ## Start here
 
@@ -10,13 +10,11 @@ Choose a release from the [official downloads](https://github.com/eternalTech-ai
 4. **For AI websites**, follow **Connect Chrome or Edge** when it appears. Memory Check opens the extensions page, copies the folder path and checks for the first saved chat. If you skip this step or your version opens directly to the workspace, see the [browser setup guide](BROWSER-CONNECTIONS.md).
 5. **Optional local AI** is under **Settings → Local AI**. The app guides the download and startup. You can start reading saved chats while this runs.
 
-## Development previews
+## Already using Memory Check
 
-For an explicitly approved preview test, first verify the official release source
-and checksum. If macOS blocks an unverified developer, try opening the package or
-installed app, then check **System Settings → Privacy & Security → Open Anyway**.
-Only approve that individual download if you trust it; this does not notarize it.
-See [Apple's documented per-app approval](https://support.apple.com/en-us/102445).
+1. Close Memory Check and download the installer for your computer.
+2. Run it with the same computer account and keep the existing installation and data when setup offers to upgrade.
+3. Open Memory Check. Your saved workspace stays in place. After this one-time manual installation, check for future versions under **Settings → Updates**.
 If the alert reports malware, damage or revoked authorization, stop and report it.
 
 Windows SmartScreen may offer **Run anyway** for an unrecognized file. Managed
@@ -37,7 +35,7 @@ The release notes list the exact source revision and platform CI results. CI che
 
 ## Later versions
 
-In Settings → Updates, use Check for updates or enable Check automatically for daily checks. On 0.15.8, automatic installation is a separate optional choice. Otherwise choose Download update and then Install and restart. Existing 0.15.2 clients confirm their first upgrade manually. Updates preserve saved data, permissions and the local AI pack. Versions without an updater need one manual upgrade. An app that cannot start may require installer repair. Normal Windows uninstall retains saved data and model files; use the application privacy controls for explicit data deletion.
+In **Settings → Updates**, use **Check for updates** or turn on **Check automatically** for daily checks. Choose **Download update** and then **Install and restart**, or enable the separate automatic installation option. Updates preserve saved data, permissions and the local AI pack.
 
 ## Missing recent chats or multiple Claude folders
 

@@ -1,0 +1,19 @@
+{
+  "version": "0.15.30",
+  "notes": "Code-signed development preview. Windows Authenticode signed. macOS apps and installers are signed and notarized. The in-app updater verifies each package separately.",
+  "pub_date": "2026-12-10T18:15:31.015070+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory.Check_0.15.30_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNk11T1dHUlBVd0dvbWRIblZSNUlaaXRpajZPcnA2WUJacjZPZ0lwTno4Z3Rrc3pGdEt5K3F2by96aDBzdTN4VXZuSlRaWSs5RE5ZVjB0dFo2b3RFQjBUSVBZRkR4NXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI2NTMwCWZpbGU6TWVtb3J5LkNoZWNrXzAuMTUuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMzAKdDAwZ1ZTTlZIa2RHR2dVZnc3YWV4YjdCY0NWUU9vZWMySHVzWkVrZVk1bjZZRGxkU0x0dmZZNTZJby9ERWRnUkUwSGdOOEtzK0NYbDJWRVVwMnQ5QVE9PQo="
+    },
+    "darwin-aarch64": {
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory-Check_0.15.30_apple-silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNk11T1dHUlBVd092L1FBdWp5enpkd3FMcHlpR2RGZHlQSkRqNGpZc2pUR0xaeEhFYitQcUorWXRzd3gxYmprRHJ6ZG1zNVNtQTA1eUVGVDZBTlMzREIrMlRPdGZOM3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI2NTMwCWZpbGU6TWVtb3J5LUNoZWNrXzAuMTUuMzBfYXBwbGUtc2lsaWNvbi5hcHAudGFyLmd6CXZlcnNpb246MC4xNS4zMAp1ODNkOGgxMkxKY2lQNFIvRUlwUk5LL0hsWUozaXNaM0FjWXQzazBSMTBwTWpQbGNZTWZKejhjYzRoenhCYTRmeE1zcUZRWkNoMHJGYVNkRnlCSHlCdz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory-Check_0.15.30_intel.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNk11T1dHUlBVd0RodnFDeFJqRkdoS0dRSXBuYU1temluY08xSXFFZDZLeXNDRWhoK2RjZUk2aU5oZFI3SkRVd2JuNkloZkllcXlOOGdQKytTRzBjZ2NxMzJYSThFZEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI2NTMwCWZpbGU6TWVtb3J5LUNoZWNrXzAuMTUuMzBfaW50ZWwuYXBwLnRhci5negl2ZXJzaW9uOjAuMTUuMzAKaWtSaUdnNlNhQmFKbUF6ZWxEOE5SQzlnMmVJdHVnZTBqSTVya1ROY1dUV2xkblhIaW1KelltaUQrVU5PNlB6dWlDZ21qSFkwdXFWU1NyeFZjZGNTQWc9PQo="
+    }
+  }
+}

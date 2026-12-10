@@ -10,7 +10,9 @@ The helper validates package version, repository URL, hashes and platform entrie
 
 ## Downloads
 
-[Download Memory Check 0.15.8 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.8-preview.1). Development preview for Windows x64, Mac Apple Silicon and Mac Intel. All 13 public assets were anonymously downloaded and SHA-256 checked before promoting the catalog and updater feed. Adds the compact Overview, conversation messages and grouped sub-agents in Live; fixes stale filter trends, parents missing from agent-only periods and the recorded-session footer count. [Release qualification and limitations](RELEASE-0.15.8.md).
+[Download Memory Check 0.15.30 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.30-preview.1). Signed development preview for Windows x64, Mac Apple Silicon and Mac Intel. The update fixes totals that could temporarily show the previous filter in Overview. First-time setup guides you through your local folders, Chrome or Edge, and the first saved chat.
+
+If you already use Memory Check, close it and run this installer once over the current installation with the same computer account. Then use **Settings → Updates** for later releases. [Step-by-step installation](INSTALL.md)
 
 Choose the package for your computer:
 
@@ -22,13 +24,13 @@ Choose the package for your computer:
 
 The local AI model is downloaded separately by the installed app after the user enables it. The model is not embedded in these small installers. No llama or terminal setup is required from the user.
 
-Development packages may be unsigned (Mac app ad-hoc, PKG unsigned and not notarized); consult the individual release notes. Do not disable operating-system security protections to install a package.
+The 0.15.30 Windows packages are signed by Eternal Tech S.r.l. The Mac installers are signed and notarized by Apple. The release page lists what was tested and offers checksums for every package.
 
 ## Website integration
 
 The DeTwin and Eternal Tech websites can link to the same versioned release assets in this repository. Users should not need a GitHub account to download public release assets. Private Actions artifacts are temporary and are not the public download channel.
 
-Memory Check 0.15.8 supports optional automatic checks and a separate opt-in for automatic installation. In Settings → Updates, use Check for updates or enable your preferred automatic update choices. Existing 0.15.2 clients can check, download, then install and restart while retaining their data. See `CONNECTING-WEBSITES.md` for the feed and catalog contract.
+In **Settings → Updates**, choose whether to check automatically and whether to install updates automatically. Each option has its own control. The older 0.15.8 downloads and historical test reports remain in the release archive. [Feed and catalog integration](CONNECTING-WEBSITES.md)
 
 The published Windows 0.15.2 → 0.15.3 in-app update, fresh all-history setup and normal uninstall/reinstall passed on a disposable account. Recorded chats, source grants, protected key and authored cache/source-file fingerprints were retained. Mac PKG/DMG launch and isolated signed-update replacement passed separately on both architectures.
 

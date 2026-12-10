@@ -4,7 +4,7 @@ The public binary repository is [eternalTech-ai/memory-check-downloads](https://
 
 1. Link the website's Memory Check button to the qualified release page, or render the five installer entries from that release's `DOWNLOADS.json`. Use its exact URLs, byte sizes and SHA-256 values.
 2. Offer **Windows x64 EXE**, **Mac Apple Silicon PKG/DMG**, and **Mac Intel PKG/DMG**. On a Mac, Apple menu → About This Mac identifies an Apple M-series chip or an Intel processor. A user installs one Mac format, not both.
-3. Link the release notes, `INSTALL.md` and `SHA256SUMS.txt`. Development previews must remain identified as previews; they are not OS-signed/notarized production releases.
+3. Link the release notes, `INSTALL.md` and `SHA256SUMS.txt`. Show the release channel and publisher signing status from the catalog.
 4. Use **versioned asset URLs** from the catalog. GitHub's `/releases/latest` does not select development prereleases, and GitHub can normalize spaces in uploaded names to dots. Do not invent URLs from local filenames.
 5. The sites do not need to store duplicate installers or obtain a new domain for this arrangement. The downloads stay in GitHub Releases. Website deployment, existing preview authentication and DNS remain the website colleague's responsibility.
 
@@ -20,31 +20,23 @@ This layout is supported by [GitHub Releases](https://docs.github.com/en/reposit
 
 ## The HTTPS update feed
 
-The update-capable app is configured to read:
-
-`https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/latest.json`
+Memory Check 0.15.30 reads the [current updater feed](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/v2/latest.json). Users on 0.15.8 install 0.15.30 manually once. The older app keeps reading its [original updater feed](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/latest.json).
 
 This is a small JSON index served over GitHub HTTPS, not another application or service to buy. It lists the qualified version and per-platform signed update payloads. **Do not create a placeholder or publish a feed pointing at an unpublished draft.** The app publisher installs the feed only after packages, public downloads, signatures and hashes pass verification. Website deployment is independent of this endpoint.
 
-0.15.8 supports optional daily checks and separately opted-in automatic download, installation and restart. Without that opt-in, download and installation require confirmation. Existing 0.15.2 clients confirm their first upgrade manually. Older non-updating installers need one manual upgrade. Signed version/payload verification is separate from Windows publisher signing and Apple notarization.
+Daily checks and automatic installation are separate choices in **Settings → Updates**. The app verifies the update version and package signature before installation. Windows publisher signing and Apple notarization are checked by the operating system.
 
-After publication, the publisher also places `DOWNLOADS.json` at `downloads/current.json` on this repository's main branch. The website can use that stable catalog URL to display the exact versioned installer URLs; the app's `updates/latest.json` is a different schema. Never publish either pointer before public package verification.
+After verification and publication, the publisher copies `DOWNLOADS.json` to `downloads/current.json` on the main branch. Websites use that catalog to show the exact installer URLs. The app reads its per-platform signatures from the updater feed.
 
 Stable website catalog: [downloads/current.json](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/downloads/current.json).
 
-For a static website, use these exact versioned links:
-
-- [Windows x64 setup](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory.Check_0.15.8_x64-setup.exe)
-- [Mac Apple Silicon PKG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory-Check_0.15.8_apple-silicon.pkg)
-- [Mac Intel PKG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory-Check_0.15.8_intel.pkg)
-- [Mac Apple Silicon DMG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory.Check_0.15.8_aarch64.dmg)
-- [Mac Intel DMG](https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory.Check_0.15.8_x64.dmg)
+For a static website, link to the current catalog's `release_url` or to the exact `url` of each installer in `assets`.
 
 For Mac, updater `.app.tar.gz` files are for the app's update mechanism. The website's ordinary install choices remain PKG and DMG. The optional local AI is downloaded separately inside the app after consent, not through these website installer links.
 
 ## Current publication state
 
-0.15.8-preview.1 is published for Windows x64, Mac Apple Silicon and Mac Intel. All 13 assets were downloaded anonymously and checked against the locally verified originals before publishing the feed and catalog. The feed advertises 0.15.8. Existing update-capable clients can discover the selected version; clients already on 0.15.8 correctly show no newer published update. The graphical evidence dashboard and unpacked browser extension preview are available after upgrading; computer search remains in Connections. See BROWSER-CONNECTIONS.md for provider coverage and manual unpacked-extension updates.
+0.15.30 is a signed development preview for Windows x64, Mac Apple Silicon and Mac Intel. The browser setup guide explains supported providers, capture coverage and how to reload the extension after an app upgrade. [Browser connections](BROWSER-CONNECTIONS.md)
 
 
 ## Automatic website version selection
@@ -53,6 +45,6 @@ Use the stable catalog on every page visit; never embed a fixed installer versio
 
 For another site, host [website-downloads.mjs](downloads/website-downloads.mjs) locally and copy [website-example.html](downloads/website-example.html). Call `connectDownloads` after rendering its three buttons and allow the catalog HTTPS origin in `connect-src`. The module is not meant to be imported from raw GitHub text.
 
-Each future publisher must complete package/signature/anonymous-download verification, publish an immutable release, then promote `downloads/current.json` and `updates/latest.json` together. That promotion updates website selection and in-app discovery without hardcoded website versions. Never point either file at a draft or an unverified candidate.
+For later releases, verify package signatures and anonymous downloads, then promote the catalog and `updates/v2/latest.json` together. New updater clients discover the new version and websites can refresh their installer links.
 
 Website preview authentication, routing, DNS and launch/reminder permissions are unchanged by this installer release. The currently protected website download pages are separate from these public GitHub assets.

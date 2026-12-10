@@ -1,46 +1,46 @@
 {
   "name": "Memory Check",
-  "version": "0.15.8",
-  "tag": "v0.15.8-preview.1",
+  "version": "0.15.30",
+  "tag": "v0.15.30-preview.1",
   "channel": "development-preview",
   "prerelease": true,
-  "os_signed": false,
-  "release_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.8-preview.1",
-  "source_commit": "d411393bff0c10bd00ed09742d969c6b9cc229eb",
-  "application_tree": "9607393dd4c190d559b65525c3c6fe542854b7ba",
+  "os_signed": true,
+  "release_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.30-preview.1",
+  "source_commit": "c9e9c8b886c9203a62b85728af068ca8a8e657d0",
+  "application_tree": "516811b32769788d090a3bb8aa38fde6301e3bea",
   "assets": [
     {
-      "name": "Memory.Check_0.15.8_x64-setup.exe",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory.Check_0.15.8_x64-setup.exe",
-      "bytes": 10537432,
-      "sha256": "59f598425954204bc7adfc7c86d577ae44319a6c508aefcf54124875c9f01875"
+      "name": "Memory.Check_0.15.30_x64-setup.exe",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory.Check_0.15.30_x64-setup.exe",
+      "bytes": 11292648,
+      "sha256": "8467abb48b68681e6e82ed8098bbc59aa506fd80e117c19bf9c86e8a89483091"
     },
     {
-      "name": "Memory.Check_0.15.8_aarch64.dmg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory.Check_0.15.8_aarch64.dmg",
-      "bytes": 12232795,
-      "sha256": "f9f9b7ff40565aa830a566b9f90959b8bc3cfb71d4f485f2f57f15bb2b3710e9"
+      "name": "Memory.Check_0.15.30_aarch64.dmg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory.Check_0.15.30_aarch64.dmg",
+      "bytes": 14316583,
+      "sha256": "50e877131c66e8b6870eca973769dcfc32ad8c552ecc7014606ba2666371ef54"
     },
     {
-      "name": "Memory-Check_0.15.8_apple-silicon.pkg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory-Check_0.15.8_apple-silicon.pkg",
-      "bytes": 12160256,
-      "sha256": "0d509cc30e35766e4b5cf62cfb329aa61bb56a1274f4fb382d111dfe4103a5ab"
+      "name": "Memory-Check_0.15.30_apple-silicon.pkg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory-Check_0.15.30_apple-silicon.pkg",
+      "bytes": 12925647,
+      "sha256": "4279a71e0b6543a544c3137cd820ac63b232379c5990425bd611a09306b6e1f8"
     },
     {
-      "name": "Memory.Check_0.15.8_x64.dmg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory.Check_0.15.8_x64.dmg",
-      "bytes": 13368104,
-      "sha256": "f3a013198c557a7ea05cf7d5eafc7c7593507ac85b01971febbff308375cbabd"
+      "name": "Memory.Check_0.15.30_x64.dmg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory.Check_0.15.30_x64.dmg",
+      "bytes": 15894638,
+      "sha256": "c8322a226a253e94d7674631ef4e4681f1b94ce507545116452e52f95eb13055"
     },
     {
-      "name": "Memory-Check_0.15.8_intel.pkg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/Memory-Check_0.15.8_intel.pkg",
-      "bytes": 13320260,
-      "sha256": "cb7768e5cdb497073f14f2511bd8a6347d458375173a57f1fbc6bf7017ba4b32"
+      "name": "Memory-Check_0.15.30_intel.pkg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/Memory-Check_0.15.30_intel.pkg",
+      "bytes": 14162614,
+      "sha256": "2f33f0a87512afbcce0a518b8530d050cb9210953630c9faadda72a7ddd20072"
     }
   ],
-  "checksums_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.8-preview.1/SHA256SUMS.txt",
-  "updates_feed_url": "https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/latest.json",
-  "updater": "Available from the first update-capable installer. Older clients need one manual upgrade."
+  "checksums_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.30-preview.1/SHA256SUMS.txt",
+  "updates_feed_url": "https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/v2/latest.json",
+  "updater": "Install this release manually to move from the legacy updater. Later updates use the v2 feed and its signing key."
 }
