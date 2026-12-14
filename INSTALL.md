@@ -16,12 +16,20 @@ Download the installer for your computer from the [official release page](https:
 
 If you choose a DMG from the release, open it and drag Memory Check to Applications. Use one installer format.
 
+## Linux x86-64
+
+1. Download the AppImage or the DEB from the current release.
+2. For AppImage, open the file properties, allow it to run as a program and open the file. For DEB, open it with your package manager and start Memory Check from Applications.
+3. Use an unlocked desktop Secret Service keyring and choose local AI history folders or import a chat export.
+
+On Linux, use the AppImage for in-app updates. Install a new DEB through your system package manager.
+
 ## Get your first results
 
 1. In Memory Check, approve the local chat folders you want included. Overview shows the chats saved so far.
-2. To include websites, open **Browser** and select the browser profile where you use AI. Follow the [browser connection guide](BROWSER-CONNECTIONS.md) to verify the extension and save your first chat.
+2. On Windows or Mac, open **Browser** and select the browser profile where you use AI. Follow the [browser connection guide](BROWSER-CONNECTIONS.md) to verify the extension and save your first chat.
 3. Use the filters in Overview to check a tool or date range. Open **Live** for recent chats or **Fixes** for suggested actions.
-4. To add local AI review, open **Settings → Local AI**. The app downloads the model and runtime after you enable them. The default model takes about 5.7 GB, plus the runtime.
+4. On supported devices, open **Settings → Local AI** for local review. The app downloads the model and runtime after you enable them. The default model takes about 5.7 GB, plus the runtime.
 
 ## Upgrade an existing installation
 
