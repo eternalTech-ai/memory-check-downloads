@@ -1,49 +1,27 @@
-# Memory Check downloads
+# Memory Check
 
-Official desktop installer distribution for Memory Check by Eternal Tech. This public repository contains download documentation and release assets only; the application source remains private.
+Understand where AI conversations lose context, see the evidence for recurring problems, and apply fixes that carry through to future chats. Memory Check is a desktop product by Eternal Tech for Windows and macOS.
 
-## Website buttons that follow the current version
+**[Browse Memory Check downloads](https://github.com/eternalTech-ai/memory-check-downloads/releases)** · **[Installation guide](https://github.com/eternalTech-ai/memory-check-downloads/blob/main/INSTALL.md)**
 
-DeTwin and Eternal Tech can host [the small website helper](downloads/website-downloads.mjs) and adapt [the HTML example](downloads/website-example.html). It reads the stable [download catalog](downloads/current.json) when the page loads and sets the three Windows/Apple Silicon/Intel buttons to the exact promoted installer URLs. A future catalog promotion updates both sites without editing version numbers in their pages. The sites must permit the HTTPS catalog in their Content Security Policy. Host the JavaScript on the website; a raw GitHub text response is not a JavaScript module CDN.
+| Your computer | Choose this installer |
+| --- | --- |
+| Windows 64-bit | Windows setup, the file ending in `_x64-setup.exe` |
+| Mac with an Apple M-series chip | Apple Silicon, the file ending in `_apple-silicon.pkg` |
+| Mac with an Intel processor | Intel, the file ending in `_intel.pkg` |
 
-The helper validates package version, repository URL, hashes and platform entries before changing buttons. If the catalog cannot be loaded, the ordinary release-page links remain available. No GitHub token or account is required. Fixed versioned links remain fixed; they do not automatically follow new versions. Updater manifests and website catalogs have different schemas.
+On a Mac, open **Apple menu → About This Mac** to check your chip. Run the installer for your computer and follow the setup in Memory Check. Existing users can install over their current copy with the same account.
 
-## Downloads
+## Connect your chats
 
-[Download Memory Check 0.15.30 for Windows and Mac](https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.30-preview.1). Signed development preview for Windows x64, Mac Apple Silicon and Mac Intel. The update fixes totals that could temporarily show the previous filter in Overview. First-time setup guides you through your local folders, Chrome or Edge, and the first saved chat.
+Choose the local AI apps and websites you use. For websites, open **Browser** in Memory Check and follow the connection guide. Overview shows saved chats and the available source filters.
 
-If you already use Memory Check, close it and run this installer once over the current installation with the same computer account. Then use **Settings → Updates** for later releases. [Step-by-step installation](INSTALL.md)
+[Browser connection guide](https://github.com/eternalTech-ai/memory-check-downloads/blob/main/BROWSER-CONNECTIONS.md)
 
-Choose the package for your computer:
+## Updates and release files
 
-| Computer | Guided installer | Alternative |
-| --- | --- | --- |
-| Windows x64 | `.exe` setup | — |
-| Mac with Apple chip (M1 and later) | Apple Silicon `.pkg` | `aarch64.dmg` |
-| Mac with Intel processor | Intel `.pkg` | `x64.dmg` |
+Use **Settings → Updates** in Memory Check to check for a new version. Automatic checking and installation are separate choices.
 
-The local AI model is downloaded separately by the installed app after the user enables it. The model is not embedded in these small installers. No llama or terminal setup is required from the user.
+[Release archive](https://github.com/eternalTech-ai/memory-check-downloads/releases) · [Download catalog](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/downloads/current.json) · [Updater manifest](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/v2/latest.json)
 
-The 0.15.30 Windows packages are signed by Eternal Tech S.r.l. The Mac installers are signed and notarized by Apple. The release page lists what was tested and offers checksums for every package.
-
-## Website integration
-
-The DeTwin and Eternal Tech websites can link to the same versioned release assets in this repository. Users should not need a GitHub account to download public release assets. Private Actions artifacts are temporary and are not the public download channel.
-
-In **Settings → Updates**, choose whether to check automatically and whether to install updates automatically. Each option has its own control. The older 0.15.8 downloads and historical test reports remain in the release archive. [Feed and catalog integration](CONNECTING-WEBSITES.md)
-
-The published Windows 0.15.2 → 0.15.3 in-app update, fresh all-history setup and normal uninstall/reinstall passed on a disposable account. Recorded chats, source grants, protected key and authored cache/source-file fingerprints were retained. Mac PKG/DMG launch and isolated signed-update replacement passed separately on both architectures.
-
-The published Windows 0.15.3 → 0.15.4 in-app update also passed, including the actual whole-computer-search controls and discovery of an authored nonstandard folder without granting it. Fresh all-history setup recovered 100-day-old and undated messages. Normal uninstall/reinstall reopened the retained recorded workspace. Counts, evidence, grants, protected key, cache and original-file fingerprints matched; SQLite integrity was OK with zero foreign-key violations. These checks used authored data in a disposable account.
-
-The published Windows **0.15.4 → 0.15.5** in-app update passed on a disposable account: public manifest, signature-verified download, actual installer replacement and restart, retained chats/grants/key/cache/source files, and no expanded update consent. Native computer search, fresh recovery of old/undated messages and normal uninstall/reinstall retention also passed. SQLite integrity was OK with zero foreign-key violations. This uses authored data; it does not certify every device or cloud provider.
-
-
-For 0.15.6, Windows packaging/install/repair/uninstall gates and both Mac architecture package/launch/update-replacement gates passed. The Windows native run passed 2,634 tests with one obsolete catalog-count assertion; the corrected complete target passed locally against byte-identical production sources. The original failed run is retained as failed. An additional hosted qualification job did not execute.
-
-The published Windows **0.15.5 → 0.15.6** in-app update passed on the existing local installation: public manifest discovery, signature-verified download, actual installer replacement and restart, and exact final payload identity. Two safe busy deferrals preceded the successful retry. Bounded checks confirmed the protected key, folder grants, history scope, local model files and Auto backend were retained; visible chat/answer counts and the new evidence dashboard remained available, and Local AI returned ready. This was an existing-workspace test, not a fresh disposable CI installation or a complete database integrity scan. Automatic update consent was not expanded.
-
-The extension is unpacked, not Store-published. Authenticated provider-site capture remains unqualified. It records loaded/rendered text, not account-wide history, hidden context or actual provider usage. Full-context local-AI and file/tool verdicts are unavailable for browser observations. GitHub Copilot IDE/CLI and Microsoft 365 Copilot require separate integrations. See the [connection and coverage guide](BROWSER-CONNECTIONS.md).
-
-
-For 0.15.8, all required Windows native/build/install gates and both Mac architecture regression/package/install/launch/update-replacement jobs passed. The real updater verifier accepted all three production signatures and rejected modified bytes and version relabelling. The 0.15.6 → 0.15.8 public in-app upgrade is not independently claimed by these package checks. See [the full 0.15.8 report](RELEASE-0.15.8.md). Automatic checks and installation remain separate opt-ins; no consent is expanded by publication.
+This is the official installer distribution for Memory Check. Eternal Tech keeps the desktop application source in its private project repository.
