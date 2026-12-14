@@ -2,10 +2,13 @@
 title: Download Memory Check
 ---
 
-# Memory Check
+# Download Memory Check
 
 Review where your AI lost context, inspect the evidence, and carry the fixes into the next conversation.
 
+Created by **[Lorenzo Massaro](https://github.com/LorMas05)** · Published by Eternal Tech.
+
+<!-- memory-check-lts:begin -->
 ## Download 0.15.35 LTS
 
 Choose the row that matches your computer. Each link downloads an installer from the official release.
@@ -19,9 +22,12 @@ Choose the row that matches your computer. Each link downloads an installer from
 
 On Mac, choose **Apple menu → About This Mac**. If it says **Chip** with an Apple M-series name, choose Apple Silicon. If it says **Processor** with Intel, choose Intel.
 
-[0.15.35 release notes](https://github.com/eternalTech-ai/memorycheck/releases/latest) · [SHA-256 checksums](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/SHA256SUMS.txt) · [Installation guide](./INSTALL.html)
+[0.15.35 release notes](https://github.com/eternalTech-ai/memorycheck/releases/tag/v0.15.35-lts.1) · [SHA-256 checksums](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/SHA256SUMS.txt)
+<!-- memory-check-lts:end -->
 
 ## Start using Memory Check
+
+[Installation and updates](./INSTALL.html) · [Connect browser chats](./BROWSER-CONNECTIONS.html)
 
 1. Open the installer, then launch **Memory Check**.
 2. Choose the AI histories you want to review. To connect website chats, open **Browser** in Memory Check and follow the steps until the first chat is saved. [Browser connection guide](./BROWSER-CONNECTIONS.html)
@@ -29,8 +35,8 @@ On Mac, choose **Apple menu → About This Mac**. If it says **Chip** with an Ap
 
 Open **Settings → Updates** to check for a new version. The installation guide explains how to upgrade and how the Linux packages receive updates.
 
-## Made by Eternal Tech
+## Release information
 
-[Star on GitHub](https://github.com/eternalTech-ai/memorycheck) · [See GitHub stars](https://github.com/eternalTech-ai/memorycheck/stargazers) · [GitHub releases](https://github.com/eternalTech-ai/memorycheck/releases)
+[Star on GitHub](https://github.com/eternalTech-ai/memorycheck) · [Past releases](https://github.com/eternalTech-ai/memorycheck/releases) · [GitHub repository](https://github.com/eternalTech-ai/memorycheck)
 
 This repository distributes official installers, documentation and update metadata for the proprietary Memory Check desktop app.
