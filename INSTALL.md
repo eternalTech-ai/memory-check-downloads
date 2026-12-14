@@ -1,6 +1,6 @@
 # Install Memory Check
 
-Download the installer for your computer from the [official release page](https://github.com/eternalTech-ai/memory-check-downloads/releases). A GitHub account is optional.
+Download the installer for your computer from the [official installer picker](https://eternaltech-ai.github.io/memorycheck/). A GitHub account is optional.
 
 ## Windows
 

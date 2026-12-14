@@ -1,9 +1,7 @@
 # Website download integration
 
-Use the [public download catalog](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/downloads/current.json) to show the current Memory Check version and installer links. The catalog has a `release_url` and an `assets` array with filenames, URLs, sizes and SHA-256 checksums.
+Link visitors to the [official installer picker](https://eternaltech-ai.github.io/memorycheck/). For a custom picker, read the [latest LTS catalog](https://github.com/eternalTech-ai/memorycheck/releases/latest/download/DOWNLOADS.json) from your server. It follows the official GitHub release. The catalog identifies the release and provides the name, HTTPS URL, size and SHA-256 checksum of each installer.
 
-Offer the Windows setup EXE, the Apple Silicon PKG and the Intel PKG as the three primary downloads. Open the catalog's release URL if the installer data is unavailable. The release page also links to the [installation guide](INSTALL.md) and checksums.
+Offer Windows x64, Mac Apple Silicon, Mac Intel and the available Linux x86-64 packages. Use the [latest release page](https://github.com/eternalTech-ai/memorycheck/releases/latest) if the catalog is unavailable. Link to the [installation and update guide](https://eternaltech-ai.github.io/memorycheck/INSTALL.html) for help choosing a package.
 
-The desktop app reads the [signed v2 updater manifest](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/v2/latest.json), with a separate payload for each platform. Publish the release assets first. After verifying the public bytes and signatures, advance the download catalog and updater manifest in the same commit.
-
-Use public HTTPS links. Visitors can download the installer directly. Website integration code belongs in the private project repository.
+The desktop app reads the [signed v2 updater manifest](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/v2/latest.json). This URL is for the updater and remains compatible with existing installations. The release catalog is the starting point for website download links.
