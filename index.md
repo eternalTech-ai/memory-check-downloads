@@ -1,31 +1,36 @@
 ---
-title: Memory Check downloads
+title: Download Memory Check
 ---
 
 # Memory Check
 
-Understand where AI conversations lose context, see the evidence for recurring problems, and apply fixes that carry through to future chats. Memory Check is a desktop product by Eternal Tech for Windows and macOS.
+Review where your AI lost context, inspect the evidence, and carry the fixes into the next conversation.
 
-**[Browse Memory Check downloads](https://github.com/eternalTech-ai/memory-check-downloads/releases)** · **[Installation guide](./INSTALL.html)**
+## Download 0.15.35 LTS
 
-| Your computer | Choose this installer |
+Choose the row that matches your computer. Each link downloads an installer from the official release.
+
+| Your computer | Installer |
 | --- | --- |
-| Windows 64-bit | Windows setup, the file ending in `_x64-setup.exe` |
-| Mac with an Apple M-series chip | Apple Silicon, the file ending in `_apple-silicon.pkg` |
-| Mac with an Intel processor | Intel, the file ending in `_intel.pkg` |
+| **Windows · x64** | [Download Windows Setup (.exe)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/Memory.Check_0.15.35_x64-setup.exe) |
+| **Mac · Apple Silicon** | [Download for Apple Silicon (.pkg)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/Memory-Check_0.15.35_apple-silicon.pkg) |
+| **Mac · Intel** | [Download for Intel (.pkg)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/Memory-Check_0.15.35_intel.pkg) |
+| **Linux · x86-64** | [Debian / Ubuntu (.deb)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/Memory-Check_0.15.35_amd64.deb) · [AppImage](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/Memory-Check_0.15.35_amd64.AppImage) |
 
-On a Mac, open **Apple menu → About This Mac** to check your chip. Run the installer for your computer and follow the setup in Memory Check. Existing users can install over their current copy with the same account.
+On Mac, choose **Apple menu → About This Mac**. If it says **Chip** with an Apple M-series name, choose Apple Silicon. If it says **Processor** with Intel, choose Intel.
 
-## Connect your chats
+[0.15.35 release notes](https://github.com/eternalTech-ai/memorycheck/releases/latest) · [SHA-256 checksums](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.35-lts.1/SHA256SUMS.txt) · [Installation guide](./INSTALL.html)
 
-Choose the local AI apps and websites you use. For websites, open **Browser** in Memory Check and follow the connection guide. Overview shows saved chats and the available source filters.
+## Start using Memory Check
 
-[Browser connection guide](./BROWSER-CONNECTIONS.html)
+1. Open the installer, then launch **Memory Check**.
+2. Choose the AI histories you want to review. To connect website chats, open **Browser** in Memory Check and follow the steps until the first chat is saved. [Browser connection guide](./BROWSER-CONNECTIONS.html)
+3. Use **Overview** for scan progress, **Live** to open the evidence, and **Fixes** to review the rules and Markdown you can put to work.
 
-## Updates and release files
+Open **Settings → Updates** to check for a new version. The installation guide explains how to upgrade and how the Linux packages receive updates.
 
-Use **Settings → Updates** in Memory Check to check for a new version. Automatic checking and installation are separate choices.
+## Made by Eternal Tech
 
-[Release archive](https://github.com/eternalTech-ai/memory-check-downloads/releases) · [Download catalog](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/downloads/current.json) · [Updater manifest](https://raw.githubusercontent.com/eternalTech-ai/memory-check-downloads/main/updates/v2/latest.json)
+[Star on GitHub](https://github.com/eternalTech-ai/memorycheck) · [See GitHub stars](https://github.com/eternalTech-ai/memorycheck/stargazers) · [GitHub releases](https://github.com/eternalTech-ai/memorycheck/releases)
 
-This is the official installer distribution for Memory Check. Eternal Tech keeps the desktop application source in its private project repository.
+This repository distributes official installers, documentation and update metadata for the proprietary Memory Check desktop app.
