@@ -14,7 +14,9 @@ Download the installer for your computer from the [official installer picker](ht
 2. Download and open the matching `.pkg`. Follow the standard installer prompts.
 3. Open **Memory Check** in Applications. Select the AI sources you want to connect.
 
-If you choose a DMG from the release, open it and drag Memory Check to Applications. Use one installer format.
+If you choose a DMG, drag Memory Check to Applications. Use one installer format.
+
+**If the Mac cannot find a keychain**, choose **Cancel**. The app needs the login keychain to protect your local workspace. Use a regular macOS user session with an unlocked login keychain and retry. In an isolated environment, ask its administrator to provide a working default login keychain for the same user. Keep your original keychain and workspace together. Resetting the keychain can make saved data inaccessible.
 
 ## Linux x86-64
 
@@ -26,7 +28,7 @@ On Linux, use the AppImage for in-app updates. Install a new DEB through your sy
 
 ## Get your first results
 
-1. In Memory Check, approve the local chat folders you want included. Overview shows the chats saved so far.
+1. On the first screen, use **Choose apps** to review the detected tools. **Connect local apps** starts the local scan. For a limited test, choose **Import one file** and pick a supported file containing only the conversation you want to check. A file can contain more than one chat.
 2. On Windows or Mac, open **Browser** and select the browser profile where you use AI. Follow the [browser connection guide](BROWSER-CONNECTIONS.md) to verify the extension and save your first chat.
 3. Use the filters in Overview to check a tool or date range. Open **Live** for recent chats or **Fixes** for suggested actions.
 4. On supported devices, open **Settings → Local AI** for local review. The app downloads the model and runtime after you enable them. The default model takes about 5.7 GB, plus the runtime.
@@ -41,15 +43,15 @@ Open the calendar on the Overview timeline or on a detailed chart. Choose a pres
 
 A skill is a short procedure your AI can follow when it encounters a particular problem. For instance, if it keeps saying “done” without checking the result, ask it to test the current version and show what passed, what failed and what it could not test.
 
-Open **Fixes → One project**. Memory Check finds projects in your local chats automatically. Search by name or filter by Codex or Claude Code. Check the path on the card, then choose **Activate skills**. This adds shared notes and six skills to that project. Your chat history stays unchanged. This works with Local AI off.
+Open **Fixes → One project**. Search by project name or filter by tool. Check the full path, especially if two folders have the same name. Select **Optimize folder** to add shared notes and six skills for Codex and Claude Code there. Start a new chat in that folder. Past messages stay unchanged and the skills work with Local AI off.
 
 For a new project, start a local chat there. After the scan, select **Refresh projects**. To set it up before your first chat, expand **New project or missing from the list?** and choose **Add a project manually**. Confirm the folder that holds your work. The app writes the files there.
 
-To see an example, choose **Verify work before saying done** in the skill list. Open **Preview SKILL.md** for the instructions.
+Select **How to use the skills** for examples and optional commands. Choose **Verify work before saying done** to try a check.
 
 1. Start a new session in that project. In Codex, select `memory-check-verify-completion` in the skill picker or use `$memory-check-verify-completion` in the CLI or IDE. In Claude Code, use `/memory-check-verify-completion`.
 2. Add your task, for example “Test the export on this version. Show the result and list anything you could not verify.” Ask which file the AI used. Keep each request focused on the relevant guide and case so the tool can read them in full.
-3. Use **Refresh projects** if a skill is missing. **6 of 6 ready** means the files passed verification. **Notes seen** opens a chat where a tool returned project instructions. Some reads leave no trace. Check the AI’s answer for evidence that it followed the instructions.
+3. Select **Refresh projects** if a skill is missing. **Automatic for new chats** confirms that project instructions are in place. **Notes seen** means a tool returned notes in a chat. To check the outcome, ask the assistant which file it used and what it verified.
 
 | Skill | What it helps the AI do |
 | --- | --- |
@@ -60,11 +62,13 @@ To see an example, choose **Verify work before saying done** in the skill list. 
 | Check evidence behind claims | Open the source and verify the details used in an answer. |
 | Resume after a context reset | Pick up from the last verified step. |
 
-### One chat, one project or all chats
+### Where a fix applies
 
-- **One chat.** In **Fixes → One chat**, select a conversation to view **Fix it now** in Live. Check the destination and choose **Apply to project**. For a custom preview, use **Draft with local AI** and review it before saving. These notes guide future chats in the same project. Past messages stay intact.
+- **One chat** starts with a finding. **Generate fix** opens a draft for review. You can tailor it with Local AI before saving. **Save fixes** adds the built-in checks directly to the displayed project. **Review fix** shows a saved fix. The original conversation stays intact.
 - **One project.** Memory Check links the assistant instructions to shared Markdown files for rules, confirmed decisions, case notes and handoffs. The skill folders are created under `.agents/skills/` and `.claude/skills/` in that project. **Disconnect** asks for confirmation before removing the sections and skill files Memory Check created. Your own text, existing skills, shared notes and approved cases stay in the folder.
-- **Future chats.** **Fix automatically** applies available built-in checks for sources and proof of completion. It can then add eligible instructions repeated across two different chats. Personal facts and one-off instructions need review. Switching it off pauses future additions. Use **See files and undo** to undo an earlier change.
+- **Custom skills** lets you write your own instructions for a single folder. Select **Create skill** next to its name. For example, enter “Review a release” and tell the assistant to compare the release notes with the test report before sharing. Specify what counts as proof and what to leave for the next chat. Check the folder name on the confirmation button.
+- **Manage** in the project card shows the instructions for that folder. Open **Steps and files** for a custom skill. **Turn off** removes its active instructions and keeps a copy in Memory Check. **Turn on** restores it. Start a new chat to test the change.
+- **All projects** offers general checks on this device. **Enable built-in checks** adds checks for sources and evidence of completion. Scans no longer add repeated phrases from your conversations to general rules. Use **See files and undo** to review older changes and **Turn off** to remove an existing check.
 
 ### ChatGPT, Claude and other web chats
 
@@ -74,6 +78,8 @@ Open **Fixes → One project → Use with web chats**. Use the existing project 
 
 Close Memory Check, then install the download for your computer with the same operating-system account. Open Memory Check again to continue with the existing workspace. An in-place upgrade keeps the workspace, including its saved chats and settings.
 
-For later releases open **Settings → Updates → Check for updates**. You can also enable automatic checks or installation. Install the current package manually once if your old build still uses the first updater trust, including version 0.15.8.
+In Memory Check 0.15.37, compatible installations check GitHub daily by default while the app runs. Your saved preference is respected. The update button shows when a newer version is ready to download. Choose **Settings → Updates → Check for updates** to check immediately. After the download is verified, confirm installation and restart. You can enable **Download and install automatically** separately.
+
+If a previous version has automatic checks off, check manually. Version 0.15.8 and other builds using the original updater need one manual upgrade to the current installer. On Linux, use the AppImage for in-app updates or install each DEB through the package manager.
 
 When upgrading from an older browser extension, open its toolbar icon once or restart the browser completely. The updated extension checks for compatible updates in the app folder when idle. Separate ZIP copies need manual replacement. The connection card shows when a chat was last saved.
