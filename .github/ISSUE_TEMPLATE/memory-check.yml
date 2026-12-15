@@ -1,0 +1,32 @@
+name: Memory Check feedback
+description: Report a problem or suggest an improvement to Memory Check.
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Describe the issue with test data and remove chat text, account details and keys from screenshots.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Download, installation or update
+        - Browser or local history connection
+        - Findings or data
+        - Fixes or project skills
+        - Interface or accessibility
+        - Feature suggestion
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include Memory Check version, operating system and relevant AI tool or browser.
+      placeholder: 0.15.35 on Windows 11, Chrome
+  - type: textarea
+    id: report
+    attributes:
+      label: What happened or what should improve?
+      description: Share the steps, the observed result and what you expected.
+    validations:
+      required: true
