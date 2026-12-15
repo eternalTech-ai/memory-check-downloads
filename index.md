@@ -27,7 +27,7 @@ On Mac, choose **Apple menu → About This Mac**. If it says **Chip** with an Ap
 
 ## Start using Memory Check
 
-[Installation and updates](./INSTALL.html) · [Connect browser chats](./BROWSER-CONNECTIONS.html)
+[Installation and updates](./INSTALL.html) · [Connect browser chats](./BROWSER-CONNECTIONS.html) · [Use project skills](./INSTALL.html#use-project-skills)
 
 1. Open the installer, then launch **Memory Check**.
 2. Choose the AI histories you want to review. To connect website chats, open **Browser** in Memory Check and follow the steps until the first chat is saved. [Browser connection guide](./BROWSER-CONNECTIONS.html)

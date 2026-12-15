@@ -27,6 +27,10 @@ To pause new reading and keep saved chats, use the extension's **Pause** control
 
 ## After an app update
 
-Open the extensions page in the same profile and choose **Reload** beside Memory Check. Refresh the AI tabs that were already open. For a ZIP installation, extract the current extension and select its folder in **Load unpacked**.
+**Installed from the folder prepared by Memory Check**. When moving from an older extension to 0.3.15, open the Memory Check toolbar icon once with the app running, or completely quit and reopen the browser. Refresh AI tabs that were already open. Check the last saved message in Live.
+
+Starting with 0.3.15 the extension checks for a newer verified bundle in that folder and can reload when idle if permissions and supported sites are unchanged. If Browser still shows **Update**, open the extensions page in the same browser profile, choose **Reload** beside Memory Check and refresh the chat tabs.
+
+**Installed from a separate ZIP**. Extract the latest extension and use **Load unpacked** on the updated folder. Recheck the website permissions and Live in each browser profile you use.
 
 If a managed browser restricts extensions, ask the device administrator or use the export path above.
