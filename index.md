@@ -35,6 +35,34 @@ On Mac, choose **Apple menu → About This Mac**. If it says **Chip** with an Ap
 
 Open **Settings → Updates** to check for a new version. The installation guide explains how to upgrade and how the Linux packages receive updates.
 
+## See it in action
+
+The Windows LTS app reviewing three example conversations.
+
+![Memory Check Overview with a timeline and evidence categories](./media/overview.png)
+
+[Watch the short walkthrough](./media/demo.gif) to go from the Overview to the conversation and the recorded evidence. The demo uses sample chats.
+
+## What you can investigate
+
+1. **A claim with a missing source.** The AI names a file, version or figure. Check which evidence Memory Check found in the records you connected before relying on the claim.
+2. **Work reported as done without a matching check.** Review the answer and captured tool activity to see whether a test run or other verification was recorded.
+3. **An instruction you had to repeat.** Go back to the earlier message, see where the rule was repeated, and use Fixes to prepare instructions for future sessions.
+
+## How Memory Check analyses your chats
+
+Memory Check reads the local AI histories, imports and browser captures you choose to connect. It compares messages with previous context and, where available, recorded file reads, actions and test results. A missing recording marks something worth investigating. The optional local model reviews flagged answers on supported devices.
+
+Time and cost figures are estimates based on recorded rework, pauses and available usage data. Your hourly rate is configurable in **Settings → Money and time**. Coverage depends on the sources you connected and the records they retained.
+
+The analysis runs on your device. Browser capture can save selected website conversations to the local workspace. Use **Settings → Data and privacy** to see what the app stores and manage retention.
+
+## Feedback and reports
+
+[Send feedback or report a problem](https://github.com/eternalTech-ai/memorycheck/issues/new?template=memory-check.yml). Include your Memory Check version, operating system, the tool or browser involved and the steps you took. Use sample text or a cropped screenshot for public reports.
+
+[Report a security issue privately](https://github.com/eternalTech-ai/memorycheck/security/advisories/new).
+
 ## Release information
 
 [Star on GitHub](https://github.com/eternalTech-ai/memorycheck) · [Past releases](https://github.com/eternalTech-ai/memorycheck/releases) · [GitHub repository](https://github.com/eternalTech-ai/memorycheck)
