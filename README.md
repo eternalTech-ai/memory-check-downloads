@@ -7,22 +7,22 @@ Review where your AI lost context, inspect the evidence, and carry the fixes int
 Created by **[Lorenzo Massaro](https://github.com/LorMas05)** · Published by Eternal Tech.
 
 <!-- memory-check-lts:begin -->
-## Download 0.15.37 LTS
+## Download 0.15.38 LTS
 
 Choose the row that matches your computer. Each link downloads an installer from the official release.
 
 | Your computer | Installer |
 | --- | --- |
-| **Windows · x64** | [Download Windows Setup (.exe)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.37-lts.1/Memory.Check_0.15.37_x64-setup.exe) |
-| **Mac · Apple Silicon** | [Download for Apple Silicon (.pkg)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.37-lts.1/Memory-Check_0.15.37_apple-silicon.pkg) |
-| **Mac · Intel** | [Download for Intel (.pkg)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.37-lts.1/Memory-Check_0.15.37_intel.pkg) |
-| **Linux · x86-64** | [Debian / Ubuntu (.deb)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.37-lts.1/Memory-Check_0.15.37_amd64.deb) · [AppImage](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.37-lts.1/Memory-Check_0.15.37_amd64.AppImage) |
+| **Windows · x64** | [Download Windows Setup (.exe)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.38-lts.1/Memory.Check_0.15.38_x64-setup.exe) |
+| **Mac · Apple Silicon** | [Download for Apple Silicon (.pkg)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.38-lts.1/Memory-Check_0.15.38_apple-silicon.pkg) |
+| **Mac · Intel** | [Download for Intel (.pkg)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.38-lts.1/Memory-Check_0.15.38_intel.pkg) |
+| **Linux · x86-64** | [Debian / Ubuntu (.deb)](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.38-lts.1/Memory-Check_0.15.38_amd64.deb) · [AppImage](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.38-lts.1/Memory-Check_0.15.38_amd64.AppImage) |
 
 On Mac, choose **Apple menu → About This Mac**. If it says **Chip** with an Apple M-series name, choose Apple Silicon. If it says **Processor** with Intel, choose Intel.
 
 Memory Check analyzes your chats locally. You choose which apps to connect. For a limited test, import a file containing just one conversation. On Mac, use a user account with a working login keychain. If macOS cannot find it, choose Cancel. Keep your existing keychain intact.
 
-[0.15.37 release notes](https://github.com/eternalTech-ai/memorycheck/releases/tag/v0.15.37-lts.1) · [SHA-256 checksums](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.37-lts.1/SHA256SUMS.txt)
+[0.15.38 release notes](https://github.com/eternalTech-ai/memorycheck/releases/tag/v0.15.38-lts.1) · [SHA-256 checksums](https://github.com/eternalTech-ai/memorycheck/releases/download/v0.15.38-lts.1/SHA256SUMS.txt)
 <!-- memory-check-lts:end -->
 
 ## Start using Memory Check
