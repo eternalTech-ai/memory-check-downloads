@@ -12,7 +12,8 @@ body:
         - Download, installation or update
         - Browser or local history connection
         - Findings or data
-        - Fixes or project skills
+        - Chat goals or fixes
+        - Project skills or device checks
         - Interface or accessibility
         - Feature suggestion
     validations:
@@ -22,7 +23,7 @@ body:
     attributes:
       label: Version and environment
       description: Include Memory Check version, operating system and relevant AI tool or browser.
-      placeholder: 0.15.35 on Windows 11, Chrome
+      placeholder: Version shown in Settings, operating system, browser
   - type: textarea
     id: report
     attributes:

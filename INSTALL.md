@@ -28,10 +28,19 @@ On Linux, use the AppImage for in-app updates. Install a new DEB through your sy
 
 ## Get your first results
 
-1. On the first screen, use **Choose apps** to review the detected tools. **Connect local apps** starts the local scan. For a limited test, choose **Import one file** and pick a supported file containing only the conversation you want to check. A file can contain more than one chat.
-2. On Windows or Mac, open **Browser** and select the browser profile where you use AI. Follow the [browser connection guide](BROWSER-CONNECTIONS.md) to verify the extension and save your first chat.
-3. Use the filters in Overview to check a tool or date range. Open **Live** for recent chats or **Fixes** for suggested actions.
-4. On supported devices, open **Settings → Local AI** for local review. The app downloads the model and runtime after you enable them. The default model takes about 5.7 GB, plus the runtime.
+1. On **Start your first scan**, detected local apps and available website options are preselected. Open **Choose apps** to narrow the list. Choose **Scan and set up browsers** to start, or turn off websites and choose **Connect local apps**. **Enable auto-scan** watches for supported saved histories when none are available yet.
+2. For a smaller trial, choose **Import one file**. Only chats included in that file are imported. A single archive can contain many conversations. For live website capture, follow the [browser guide](BROWSER-CONNECTIONS.md) in the profile where you use AI.
+3. Open **Overview** and check the date range and **AI sources**. In **Live**, choose a recent chat and select **Show it in the chat** to read the message behind a finding. **Fix it now** opens the actions for that conversation.
+4. On supported devices, open **Settings → Local AI** for local review. The app downloads the model and runtime after you enable them. Check the download size and model in the app before enabling it. Scanning and the built-in skills work without that download.
+
+### My tool is missing
+
+The setup catalog shows supported tools. **Overview** shows what your connected sources actually supplied. Start with **All AI** and **All time**. Check **Connections** for paused sources and processing progress.
+
+- **Local auto-scan** looks for readable histories from Gemini CLI, Antigravity, GitHub Copilot CLI, Copilot in VS Code, Cursor, Qwen Code, OpenCode, Cline, Roo Code, Kilo Code, Continue, Goose, Crush, Kimi CLI, Ollama, LM Studio, Jan, Open WebUI and AnythingLLM. A local model alone may have no saved history. Antigravity needs readable transcripts.
+- **Codex, Claude Code & files** lists local history folders and file imports. Use **Add history folder** when you save local sessions outside the usual location. A grant for one folder covers only that folder.
+- **Browser chats** uses the extension. Gemini on the web and Gemini CLI have separate records. The same applies to Claude online and Claude Code. Check the [website coverage table](BROWSER-CONNECTIONS.md#what-each-connection-reads) before expecting older chats.
+- **Search this computer** helps you find other local histories. Review the paths before adding them.
 
 ## Set the date range from a chart
 
@@ -41,9 +50,9 @@ Open the calendar on the Overview timeline or on a detailed chart. Choose a pres
 
 ## Use project skills
 
-A skill is a short procedure your AI can follow when it encounters a particular problem. For instance, if it keeps saying “done” without checking the result, ask it to test the current version and show what passed, what failed and what it could not test.
+A **fix** records one correction. A **skill** is a procedure the assistant can reuse. For example, “The report uses euros” is a correction. “Before sharing a report, check currency, period and totals against the source sheet” is a skill.
 
-Open **Fixes → One project**. Search by project name or filter by tool. Check the full path, especially if two folders have the same name. Select **Optimize folder** to add shared notes and six skills for Codex and Claude Code there. Start a new chat in that folder. Past messages stay unchanged and the skills work with Local AI off.
+Open **Fixes → Projects**. Search or filter by tool and check the full path, especially if two folders have the same name. Select **Optimize folder** to add shared notes, project instructions and six built-in skills. Open a new conversation in that folder. Existing conversations may keep the instructions they already loaded.
 
 For a new project, start a local chat there. After the scan, select **Refresh projects**. To set it up before your first chat, expand **New project or missing from the list?** and choose **Add a project manually**. Confirm the folder that holds your work. The app writes the files there.
 
@@ -51,7 +60,7 @@ Select **How to use the skills** for examples and optional commands. Choose **Ve
 
 1. Start a new session in that project. In Codex, select `memory-check-verify-completion` in the skill picker or use `$memory-check-verify-completion` in the CLI or IDE. In Claude Code, use `/memory-check-verify-completion`.
 2. Add your task, for example “Test the export on this version. Show the result and list anything you could not verify.” Ask which file the AI used. Keep each request focused on the relevant guide and case so the tool can read them in full.
-3. Select **Refresh projects** if a skill is missing. **Automatic for new chats** confirms that project instructions are in place. **Notes seen** means a tool returned notes in a chat. To check the outcome, ask the assistant which file it used and what it verified.
+3. Choose **Refresh projects** to check the files again. **Automatic for new chats** or **Project skills installed** describes the files on disk. **Notes seen** means a tool returned notes in a chat. Ask for the file used and the result of the check. Each AI client decides which instructions to read.
 
 | Skill | What it helps the AI do |
 | --- | --- |
@@ -64,21 +73,34 @@ Select **How to use the skills** for examples and optional commands. Choose **Ve
 
 ### Where a fix applies
 
-- **One chat** starts with a finding. **Generate fix** opens a draft for review. You can tailor it with Local AI before saving. **Save fixes** adds the built-in checks directly to the displayed project. **Review fix** shows a saved fix. The original conversation stays intact.
-- **One project.** Memory Check links the assistant instructions to shared Markdown files for rules, confirmed decisions, case notes and handoffs. The skill folders are created under `.agents/skills/` and `.claude/skills/` in that project. **Disconnect** asks for confirmation before removing the sections and skill files Memory Check created. Your own text, existing skills, shared notes and approved cases stay in the folder.
-- **Custom skills** lets you write your own instructions for a single folder. Select **Create skill** next to its name. For example, enter “Review a release” and tell the assistant to compare the release notes with the test report before sharing. Specify what counts as proof and what to leave for the next chat. Check the folder name on the confirmation button.
-- **Manage** in the project card shows the instructions for that folder. Open **Steps and files** for a custom skill. **Turn off** removes its active instructions and keeps a copy in Memory Check. **Turn on** restores it. Start a new chat to test the change.
-- **All projects** offers general checks on this device. **Enable built-in checks** adds checks for sources and evidence of completion. Scans no longer add repeated phrases from your conversations to general rules. Use **See files and undo** to review older changes and **Turn off** to remove an existing check.
+| What you want | Where to go | What changes |
+| --- | --- | --- |
+| Keep two tasks in one folder separate | **Live → Fix it now → Set goal** | A goal and optional rule stay with this chat in Memory Check. Use **Change scope** when the task changes. While a goal is set, project saves from that chat are blocked. |
+| Correct a specific mistake | **Fixes → Chat fixes → Generate fix** | Opens a draft for review. Check the evidence, the next action and the destination. **Approve and save fix** writes to the displayed project. |
+| Run a repeatable check | **Fixes → Skills → Create skill** | Create or import instructions for one folder. **Turn into a skill** also starts from an eligible fix preview. |
+| Apply a general check across folders | **Fixes → Device checks** | Built-in checks only. Scans never add text from your chats to these checks. Review existing changes with **See files and undo**. |
+
+**Try a fix.** Suppose a response says an export passed without recording a test. Open the message, review the evidence and generate a fix. Ask the assistant to show the test and result before confirming an export. Save to the project only if this check belongs in other export tasks there. For a one-time instruction, choose **Save for this chat**, then **Copy scope change** or **Save chat Markdown** to take it into the conversation. Memory Check does not post messages for you.
+
+**Apply several fixes together.** Select **Apply fixes in bulk** in Projects. Filter the list, review the full paths and choose the folders. **Standard** installs the six project skills and creates built-in checks for eligible recent chats in that list. **Saved custom** restores instructions you previously approved and then paused in each project. **Both** runs both actions. Select **Approve and apply** once. Check the result for each folder. Open **Chat fixes** to narrow the list by chat or browse older chats. Private goals, web chats and new AI drafts are excluded.
+
+**Reuse a custom skill.** Open **Manage → Share or reuse skill** on an active skill. Check the five fields for private details, then copy them for a conversation, copy the JSON for import or select another ready project and choose **Copy and turn on**. The second project gets an independent copy. Later edits stay in their respective projects.
+
+**Choose how to write a skill.** Start with a task, use optional Local AI, import a skill, or use your own AI. With your own AI, review the brief, select **Copy brief**, paste it into your chosen tool and bring the response back. Select **Preview skill** and review the steps before saving. Anything you paste into another service is shared with that service. Keep credentials and unrelated private details out of the brief.
+
+**See the files.** In an optimized folder, `AGENTS.md` and `CLAUDE.md` point to notes, a case index and procedures. These Markdown files are instructions. A separate agent does not start. Codex and Claude Code can read skills from `.agents/skills/` and `.claude/skills/`. Other tools vary in their support for project files. Check changes before committing or sharing a project folder.
+
+**Turn off one item.** Open the project’s **Manage** panel, select the correction or custom skill and choose **Turn off**. Use **Turn on** to restore it. **Remove project skills** removes the installed skill set and its links for that folder. Your own files, notes and saved corrections remain. Chat scanning continues.
 
 ### ChatGPT, Claude and other web chats
 
-Open **Fixes → One project → Use with web chats**. Use the existing project files or save the Markdown preview. Review the rules, confirmed memory and handoff, plus the case note or playbook for your task. Add those files to ChatGPT project sources, Claude project knowledge or context, or attach them directly to a chat. Copy the setup prompt with your task and ask which rule and file the AI used. Save approved changes back to your project files and replace the old attachments when needed.
+Open **Fixes → Projects → Use with web chats**. Use the existing project files or save the Markdown preview. Review the rules, confirmed memory and handoff, plus the case note or playbook for your task. Add those files to ChatGPT project sources, Claude project knowledge or context, or attach them directly to a chat. Copy the setup prompt with your task and ask which rule and file the AI used. Save approved changes back to your project files and replace the old attachments when needed.
 
 ## Upgrade an existing installation
 
 Close Memory Check, then install the download for your computer with the same operating-system account. Open Memory Check again to continue with the existing workspace. An in-place upgrade keeps the workspace, including its saved chats and settings.
 
-In Memory Check 0.15.37, compatible installations check GitHub daily by default while the app runs. Your saved preference is respected. The update button shows when a newer version is ready to download. Choose **Settings → Updates → Check for updates** to check immediately. After the download is verified, confirm installation and restart. You can enable **Download and install automatically** separately.
+From Memory Check 0.15.37 onward, compatible installations check GitHub daily by default while the app runs. Your saved preference is respected. The update button shows when a newer version is ready to download. Choose **Settings → Updates → Check for updates** to check immediately. After the download is verified, confirm installation and restart. You can enable **Download and install automatically** separately.
 
 If a previous version has automatic checks off, check manually. Version 0.15.8 and other builds using the original updater need one manual upgrade to the current installer. On Linux, use the AppImage for in-app updates or install each DEB through the package manager.
 

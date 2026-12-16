@@ -29,19 +29,27 @@ Memory Check analyzes your chats locally. You choose which apps to connect. For 
 
 [Installation and updates](./INSTALL.md) · [Connect browser chats](./BROWSER-CONNECTIONS.md) · [Use project skills](./INSTALL.md#use-project-skills)
 
-1. Open the installer, then launch **Memory Check**.
-2. Choose the AI histories you want to review. To connect website chats, open **Browser** in Memory Check and follow the steps until the first chat is saved. [Browser connection guide](./BROWSER-CONNECTIONS.md)
-3. Use **Overview** for scan progress, **Live** to open the evidence, and **Fixes** to review the rules and Markdown you can put to work.
+1. **Start a scan.** Install Memory Check and open it. Review the preselected apps and websites. For a small trial, select **Import one file** and choose a file with only the chats you want to review.
+2. **Check a result.** In **Overview**, select a tool and a date range. In **Live**, choose a recent chat and open the message behind a finding. For website chats, confirm the first saved message under **Browser**.
+3. **Choose where the correction belongs.** A temporary goal stays with one chat. A project fix helps with a specific mistake. A skill describes a method your AI can reuse.
 
-Open **Settings → Updates** to check for a new version. The installation guide explains how to upgrade and how the Linux packages receive updates.
+| I want to… | Open |
+| --- | --- |
+| Keep two tasks in the same folder separate | **Live → Fix it now → Set goal** |
+| Review one mistake before saving a correction | **Fixes → Chat fixes** |
+| Give new chats access to shared project notes | **Fixes → Projects → Optimize folder** |
+| Create or import a repeatable workflow | **Fixes → Skills** |
+| Manage built-in checks across projects | **Fixes → Device checks** |
+
+[See examples and learn how to undo a change](./INSTALL.md#where-a-fix-applies) · [Find a missing tool](./INSTALL.md#my-tool-is-missing) · [Update an existing installation](./INSTALL.md#upgrade-an-existing-installation)
 
 ## See it in action
 
-The Windows LTS app reviewing three example conversations.
+The Windows walkthrough uses three example conversations. Your workspace shows the histories you connect.
 
 ![Memory Check Overview with a timeline and evidence categories](./media/overview.png)
 
-[Watch the short walkthrough](./media/demo.gif) to go from the Overview to the conversation and the recorded evidence. The demo uses sample chats.
+[Watch the short walkthrough](./media/demo.gif) to go from the Overview to the conversation and the recorded evidence. Controls in older recordings can differ from the current release.
 
 ## What you can investigate
 
