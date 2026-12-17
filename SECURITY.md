@@ -8,6 +8,10 @@ Use the [official installer picker](https://eternaltech-ai.github.io/memorycheck
 2. On Windows, check the publisher under **Properties → Digital Signatures**. On macOS, use the signed and notarized installer. If the platform rejects a signature or the digest differs, stop and download a fresh copy from the official release.
 3. In-app updates verify the package signature before installation. Use **Settings → Updates** to check for a newer release. A Debian package requires a separate installation.
 
+## Automatic changes to project files
+
+Auto-apply starts off. When you enable it, check the selected projects, chat triggers and standard fixes. Anyone who can access a shared project may see its instructions. A chat trigger limits which findings can cause a write to the project. It does not restrict who can read the resulting file. Turn off auto-apply in **Projects** to stop future additions and review existing items under **Library → Saved fixes**.
+
 ## Keep your workspace private
 
 - Memory Check reviews connected histories on this device. The extension stores selected browser messages locally. The app contacts GitHub for update checks and package downloads.

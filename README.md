@@ -35,11 +35,14 @@ Memory Check analyzes your chats locally. You choose which apps to connect. For 
 
 | I want to… | Open |
 | --- | --- |
-| Keep two tasks in the same folder separate | **Live → Fix it now → Set goal** |
-| Review one mistake before saving a correction | **Fixes → Chat fixes** |
-| Give new chats access to shared project notes | **Fixes → Projects → Optimize folder** |
-| Create or import a repeatable workflow | **Fixes → Skills** |
-| Manage built-in checks across projects | **Fixes → Device checks** |
+| Keep two tasks in the same folder separate | **Live → Set goal** |
+| Review one mistake before saving a correction | **Live → Review fixes** |
+| Give new chats access to shared project notes | **Projects → Folders → Optimize folder** |
+| Create or import a skill | **Library → Create skill** |
+| Apply standard fixes after scans | **Projects → Set up auto-apply** |
+| Reuse an existing skill in another project | **Library → My skills → Add to project** |
+| Turn off a saved correction | **Library → Saved fixes** |
+| Manage general rules for Codex and Claude Code | **Settings → Rules for all projects** |
 
 [See examples and learn how to undo a change](./INSTALL.md#where-a-fix-applies) · [Find a missing tool](./INSTALL.md#my-tool-is-missing) · [Update an existing installation](./INSTALL.md#upgrade-an-existing-installation)
 
@@ -55,13 +58,13 @@ The Windows walkthrough uses three example conversations. Your workspace shows t
 
 1. **A claim with a missing source.** The AI names a file, version or figure. Check which evidence Memory Check found in the records you connected before relying on the claim.
 2. **Work reported as done without a matching check.** Review the answer and captured tool activity to see whether a test run or other verification was recorded.
-3. **An instruction you had to repeat.** Go back to the earlier message, see where the rule was repeated, and use Fixes to prepare instructions for future sessions.
+3. **An instruction you had to repeat.** Go back to the earlier message, see where the rule was repeated, and review suggested fixes in Live.
 
 ## How Memory Check analyses your chats
 
 Memory Check reads the local AI histories, imports and browser captures you choose to connect. It compares messages with previous context and, where available, recorded file reads, actions and test results. A missing recording marks something worth investigating. The optional local model reviews flagged answers on supported devices.
 
-Time and cost figures are estimates based on recorded rework, pauses and available usage data. Your hourly rate is configurable in **Settings → Money and time**. Coverage depends on the sources you connected and the records they retained.
+**Why can estimates change?** New evidence can clear a flag. Several replies can also belong to one turn. Open the help icon next to **Money lost** to compare flagged replies with the turns counted and see the calculation. [Read the estimate guide](./INSTALL.md#how-estimates-change).
 
 The analysis runs on your device. Browser capture can save selected website conversations to the local workspace. Use **Settings → Data and privacy** to see what the app stores and manage retention.
 

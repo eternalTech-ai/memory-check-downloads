@@ -48,15 +48,24 @@ The setup catalog shows supported tools. **Overview** shows what your connected 
 
 Open the calendar on the Overview timeline or on a detailed chart. Choose a preset or enter both dates. In Overview, select a column to zoom to its dates. In a detailed timeline, select one column or drag across a range, then select **Zoom to these dates**. The charts share the same work period and keep the AI and model filters. Select **All time** in the calendar to reset the dates.
 
+### How estimates change
+
+Open **Overview** and select the help icon next to **Money lost**. Compare the same dates, sources and models. The breakdown shows your estimated work and waiting, the hourly rate and the token value that was included.
+
+- A missing source is a reason to check a reply. The app looks for the specific statement and checks it against the available evidence. A question about a rule can have a different meaning from an instruction.
+- A review may support a claim, flag it or leave it inconclusive. An inconclusive review contributes no flagged-answer cost. Other independently recorded work can still count.
+- Several flagged replies can refer to one turn. The app counts overlapping work once. A new review can reduce the estimate even when you keep every chat.
+- The high estimate values work and eligible waiting at your hourly rate. If rework tokens are included, the app adds up to 25% of each category’s time value, based on the recorded tokens and reference prices. Set the hourly value and currency in **Settings → Money and time**.
+
 ## Use project skills
 
 A **fix** records one correction. A **skill** is a procedure the assistant can reuse. For example, “The report uses euros” is a correction. “Before sharing a report, check currency, period and totals against the source sheet” is a skill.
 
-Open **Fixes → Projects**. Search or filter by tool and check the full path, especially if two folders have the same name. Select **Optimize folder** to add shared notes, project instructions and six built-in skills. Open a new conversation in that folder. Existing conversations may keep the instructions they already loaded.
+Open **Projects → Folders**. Search or filter by tool and check the full path, especially if two folders have the same name. Select **Optimize folder** to add shared notes, project instructions and six built-in skills. Open a new conversation in that folder. Existing conversations may keep the instructions they already loaded.
 
 For a new project, start a local chat there. After the scan, select **Refresh projects**. To set it up before your first chat, expand **New project or missing from the list?** and choose **Add a project manually**. Confirm the folder that holds your work. The app writes the files there.
 
-Select **How to use the skills** for examples and optional commands. Choose **Verify work before saying done** to try a check.
+Open **Library → Built-in skills** to explore the six skills. Choose **Verify work before saying done** to try a check.
 
 1. Start a new session in that project. In Codex, select `memory-check-verify-completion` in the skill picker or use `$memory-check-verify-completion` in the CLI or IDE. In Claude Code, use `/memory-check-verify-completion`.
 2. Add your task, for example “Test the export on this version. Show the result and list anything you could not verify.” Ask which file the AI used. Keep each request focused on the relevant guide and case so the tool can read them in full.
@@ -75,26 +84,32 @@ Select **How to use the skills** for examples and optional commands. Choose **Ve
 
 | What you want | Where to go | What changes |
 | --- | --- | --- |
-| Keep two tasks in one folder separate | **Live → Fix it now → Set goal** | A goal and optional rule stay with this chat in Memory Check. Use **Change scope** when the task changes. While a goal is set, project saves from that chat are blocked. |
-| Correct a specific mistake | **Fixes → Chat fixes → Generate fix** | Opens a draft for review. Check the evidence, the next action and the destination. **Approve and save fix** writes to the displayed project. |
-| Run a repeatable check | **Fixes → Skills → Create skill** | Create or import instructions for one folder. **Turn into a skill** also starts from an eligible fix preview. |
-| Apply a general check across folders | **Fixes → Device checks** | Built-in checks only. Scans never add text from your chats to these checks. Review existing changes with **See files and undo**. |
+| Keep two tasks in one folder separate | **Live → Set goal** | A goal and optional rule stay with this chat in Memory Check. Use **Change scope** when the task changes. While a goal is set, project saves from that chat are blocked. |
+| Correct a specific mistake | **Live → Review fixes** | Check the suggestion and destination. The built-in draft is ready to use. Local AI can optionally adapt it before you approve it. |
+| Create a skill | **Library → Create skill** | Give your AI instructions, a trigger and a way to verify the result. Select the destination project. |
+| Apply a general rule | **Settings → Rules for all projects** | See what each rule changes in Codex or Claude Code. Check the files, tools and status, or turn the rule off. Scans never add personal chat text here. |
 
 **Try a fix.** Suppose a response says an export passed without recording a test. Open the message, review the evidence and generate a fix. Ask the assistant to show the test and result before confirming an export. Save to the project only if this check belongs in other export tasks there. For a one-time instruction, choose **Save for this chat**, then **Copy scope change** or **Save chat Markdown** to take it into the conversation. Memory Check does not post messages for you.
 
-**Apply several fixes together.** Select **Apply fixes in bulk** in Projects. Filter the list, review the full paths and choose the folders. **Standard** installs the six project skills and creates built-in checks for eligible recent chats in that list. **Saved custom** restores instructions you previously approved and then paused in each project. **Both** runs both actions. Select **Approve and apply** once. Check the result for each folder. Open **Chat fixes** to narrow the list by chat or browse older chats. Private goals, web chats and new AI drafts are excluded.
+**Apply once.** Select **Apply fixes in bulk** in Projects. Review the paths and changes. You can apply standard fixes, restore previously approved custom instructions in their own folders or do both.
 
-**Reuse a custom skill.** Open **Manage → Share or reuse skill** on an active skill. Check the five fields for private details, then copy them for a conversation, copy the JSON for import or select another ready project and choose **Copy and turn on**. The second project gets an independent copy. Later edits stay in their respective projects.
+**Apply after each scan.** Go to **Projects → Set up auto-apply**. Select the standard fixes you want, then choose all eligible folders, specific folders or specific chats. This starts off. When enabled it checks current matches and runs again after scans. All folders includes newly detected projects. The app skips web chats, sub-agents, disconnected projects and chats with a private goal.
+
+**Check the destination.** A selected chat determines which findings can trigger a fix. The fix is saved to that chat’s project and may be used in other chats in the same folder. It can set up shared notes and built-in skills. Auto-apply uses standard instructions and leaves out your personal messages and AI drafts. To keep an instruction private to one chat, use **Set goal** instead.
+
+**Stop auto-apply.** Turn it off in Projects to stop future additions. Open **Library → Saved fixes** to turn off a specific correction. A paused fix stays paused when a later scan finds the same issue.
+
+**Reuse a custom skill.** Open **Library → My skills → Add to project**, check the content and the full destination path, then choose **Copy and turn on**. The second project gets an independent copy. Later edits stay in their respective projects.
 
 **Choose how to write a skill.** Start with a task, use optional Local AI, import a skill, or use your own AI. With your own AI, review the brief, select **Copy brief**, paste it into your chosen tool and bring the response back. Select **Preview skill** and review the steps before saving. Anything you paste into another service is shared with that service. Keep credentials and unrelated private details out of the brief.
 
 **See the files.** In an optimized folder, `AGENTS.md` and `CLAUDE.md` point to notes, a case index and procedures. These Markdown files are instructions. A separate agent does not start. Codex and Claude Code can read skills from `.agents/skills/` and `.claude/skills/`. Other tools vary in their support for project files. Check changes before committing or sharing a project folder.
 
-**Turn off one item.** Open the project’s **Manage** panel, select the correction or custom skill and choose **Turn off**. Use **Turn on** to restore it. **Remove project skills** removes the installed skill set and its links for that folder. Your own files, notes and saved corrections remain. Chat scanning continues.
+**Turn off one item.** Open **Library → Saved fixes** or **Library → My skills**. Use **Turn off** for one item and **Turn on** to restore it. To remove the set from one folder, go to **Projects → View details → Remove project skills**. Chat scanning continues. Check the file list before sharing a project with other people.
 
 ### ChatGPT, Claude and other web chats
 
-Open **Fixes → Projects → Use with web chats**. Use the existing project files or save the Markdown preview. Review the rules, confirmed memory and handoff, plus the case note or playbook for your task. Add those files to ChatGPT project sources, Claude project knowledge or context, or attach them directly to a chat. Copy the setup prompt with your task and ask which rule and file the AI used. Save approved changes back to your project files and replace the old attachments when needed.
+Open **Projects → Use with web chats**. Use the existing project files or save the Markdown preview. Review the rules, confirmed memory and handoff, plus the case note or playbook for your task. Add those files to ChatGPT project sources, Claude project knowledge or context, or attach them directly to a chat. Copy the setup prompt with your task and ask which rule and file the AI used. Save approved changes back to your project files and replace the old attachments when needed.
 
 ## Upgrade an existing installation
 
