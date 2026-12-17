@@ -32,16 +32,16 @@ Memory Check analyzes your chats locally. You choose which apps to connect. For 
 [Installation and updates](./INSTALL.html) · [Connect browser chats](./BROWSER-CONNECTIONS.html) · [Use project skills](./INSTALL.html#use-project-skills)
 
 1. **Start a scan.** Install Memory Check and open it. Review the preselected apps and websites. For a small trial, select **Import one file** and choose a file with only the chats you want to review.
-2. **Check a result.** In **Overview**, select a tool and a date range. In **Live**, choose a recent chat and open the message behind a finding. For website chats, confirm the first saved message under **Browser**.
+2. **Follow an issue.** Choose the tool and dates in **Overview**. Select a row under **What keeps going wrong?**. In **Problems**, expand **Cases in your chats** to see the messages. Choose **Live** to open a recent conversation.
 3. **Choose where the correction belongs.** A temporary goal stays with one chat. A project fix helps with a specific mistake. A skill describes a method your AI can reuse.
 
 | I want to… | Open |
 | --- | --- |
 | Keep two tasks in the same folder separate | **Live → Set goal** |
 | Review one mistake before saving a correction | **Live → Review fixes** |
-| Give new chats access to shared project notes | **Projects → Folders → Optimize folder** |
+| Give new chats access to shared project notes | **Fixes → Folders → Optimize folder** |
 | Create or import a skill | **Library → Create skill** |
-| Apply standard fixes after scans | **Projects → Set up auto-apply** |
+| Apply standard fixes after scans | **Fixes → Set up auto-apply** |
 | Reuse an existing skill in another project | **Library → My skills → Add to project** |
 | Turn off a saved correction | **Library → Saved fixes** |
 | Manage general rules for Codex and Claude Code | **Settings → Rules for all projects** |
@@ -50,11 +50,22 @@ Memory Check analyzes your chats locally. You choose which apps to connect. For 
 
 ## See it in action
 
-The Windows walkthrough uses three example conversations. Your workspace shows the histories you connect.
+The screenshots and video use example data. Your results depend on the histories you connect.
 
-![Memory Check Overview with a timeline and evidence categories](./media/overview.png)
+![Overview showing estimated time lost and issue rates with sample counts](./media/overview.png)
+
+[See an example of a repeated instruction in Problems](./media/problems.png)
 
 [Watch the short walkthrough](./media/demo.gif) to go from the Overview to the conversation and the recorded evidence. Controls in older recordings can differ from the current release.
+
+## Read your dashboard
+
+**Rate** is selected when you open Overview. Choose **Count** for totals. A high percentage can come from a small sample. Look at the numbers beside it before comparing tools.
+
+- **Chat length** groups chats by how many messages you sent. Expand it, filter by tool or issue and select a bar to see a recent example. A chat counts once in each comparison.
+- **AI tools** compares findings per 100 answers. Open the chart and choose **Model** to compare models instead. One answer can have several findings.
+- **Estimated time lost** separates rework and waiting. Select the hours for a breakdown or the amount to see how the estimate is valued.
+- **Fixes** takes you to the folders and chats you can help. You choose where a fix can be saved.
 
 ## What you can investigate
 
@@ -64,9 +75,9 @@ The Windows walkthrough uses three example conversations. Your workspace shows t
 
 ## How Memory Check analyses your chats
 
-Memory Check reads the local AI histories, imports and browser captures you choose to connect. It compares messages with previous context and, where available, recorded file reads, actions and test results. A missing recording marks something worth investigating. The optional local model reviews flagged answers on supported devices.
+Memory Check reads the local AI histories, imports and browser captures you choose to connect. It compares messages with previous context and, where available, recorded file reads, actions and test results. A missing recording marks something worth investigating. The optional local model reviews selected replies on supported devices. Turn it off from the sidebar or under **Settings → Local AI** to keep scanning without model inference.
 
-**Why can estimates change?** New evidence can clear a flag. Several replies can also belong to one turn. Open the help icon next to **Money lost** to compare flagged replies with the turns counted and see the calculation. [Read the estimate guide](./INSTALL.md#how-estimates-change).
+**Why can estimates change?** New evidence can clear a finding. Time that you might spend rechecking a reply can affect the high estimate while its review is still open. [Read the estimate guide](./INSTALL.md#how-estimates-change).
 
 The analysis runs on your device. Browser capture can save selected website conversations to the local workspace. Use **Settings → Data and privacy** to see what the app stores and manage retention.
 

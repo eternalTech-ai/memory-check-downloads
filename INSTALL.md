@@ -30,7 +30,7 @@ On Linux, use the AppImage for in-app updates. Install a new DEB through your sy
 
 1. On **Start your first scan**, detected local apps and available website options are preselected. Open **Choose apps** to narrow the list. Choose **Scan and set up browsers** to start, or turn off websites and choose **Connect local apps**. **Enable auto-scan** watches for supported saved histories when none are available yet.
 2. For a smaller trial, choose **Import one file**. Only chats included in that file are imported. A single archive can contain many conversations. For live website capture, follow the [browser guide](BROWSER-CONNECTIONS.md) in the profile where you use AI.
-3. Open **Overview** and check the date range and **AI sources**. In **Live**, choose a recent chat and select **Show it in the chat** to read the message behind a finding. **Fix it now** opens the actions for that conversation.
+3. Open **Overview** and check the date range and **AI sources**. Select a problem to see the evidence. In **Live**, choose a recent chat and open **Review fixes** when suggestions are available. **Set goal** keeps the current task separate from other chats in the same folder.
 4. On supported devices, open **Settings → Local AI** for local review. The app downloads the model and runtime after you enable them. Check the download size and model in the app before enabling it. Scanning and the built-in skills work without that download.
 
 ### My tool is missing
@@ -42,18 +42,36 @@ The setup catalog shows supported tools. **Overview** shows what your connected 
 - **Browser chats** uses the extension. Gemini on the web and Gemini CLI have separate records. The same applies to Claude online and Claude Code. Check the [website coverage table](BROWSER-CONNECTIONS.md#what-each-connection-reads) before expecting older chats.
 - **Search this computer** helps you find other local histories. Review the paths before adding them.
 
+## Read a finding
+
+**Overview** and **Problems** start on **Rate**. Select **Count** to see totals. Use the same date, model and source filters when comparing two results.
+
+| Finding | What to check |
+| --- | --- |
+| Missing sources | How many answers with specific details lacked a matching source in the records? |
+| Missing file reads | Did an answer name or cite a file without a recorded read? |
+| Missing proof | Did the AI report success with no recorded action, no test run or a failed check? |
+| Flagged claims | Among replies reviewed by Local AI, how many lacked support or conflicted with the evidence? |
+| Forgot what you said | How often did your messages correct something the AI had been told or shown? |
+| Repeated instructions | How often did you have to give an instruction again? |
+
+One answer can have several findings. Each percentage uses the group shown for that row. An incomplete transcript can leave a source or an action out. Under **Problems**, expand **Cases in your chats** to inspect the examples before choosing a fix. You can change the number of cases per page.
+
+Expand **Chat length** to filter by AI tool and issue. Each bar shows the share of recent chats with a matching issue, grouped by the number of messages you sent. One chat counts once even if it has several findings. Longer conversations offer more chances for a problem to appear.
+
 ## Set the date range from a chart
 
-**Money lost** in Overview combines the estimated value of time and rework tokens in the selected period. It is a high estimate. Your actual subscription bill can be different. Select the total to see the breakdown.
+**Estimated time lost** in Overview combines rework and eligible waiting in the selected period. Select the hours for a breakdown. The value beside it estimates the time and additional AI usage. Your actual bill can differ.
 
 Open the calendar on the Overview timeline or on a detailed chart. Choose a preset or enter both dates. In Overview, select a column to zoom to its dates. In a detailed timeline, select one column or drag across a range, then select **Zoom to these dates**. The charts share the same work period and keep the AI and model filters. Select **All time** in the calendar to reset the dates.
 
 ### How estimates change
 
-Open **Overview** and select the help icon next to **Money lost**. Compare the same dates, sources and models. The breakdown shows your estimated work and waiting, the hourly rate and the token value that was included.
+Open **Overview** and select the help icon next to **Estimated time lost**. Compare the same dates, sources and models. The breakdown shows your estimated work and waiting, the hourly rate and the token value that was included.
 
 - A missing source is a reason to check a reply. The app looks for the specific statement and checks it against the available evidence. A question about a rule can have a different meaning from an instruction.
-- A review may support a claim, flag it or leave it inconclusive. An inconclusive review contributes no flagged-answer cost. Other independently recorded work can still count.
+- Local AI reviews selected replies in the background. It starts with stronger clues. If a reply needs another look, the high estimate can include possible rechecking time. The review alone adds no flag to Live. A later result can change the estimate.
+- Turn off Local AI in the sidebar or in **Settings → Local AI** to stop model work. Basic scanning and the built-in skills still work.
 - Several flagged replies can refer to one turn. The app counts overlapping work once. A new review can reduce the estimate even when you keep every chat.
 - The high estimate values work and eligible waiting at your hourly rate. If rework tokens are included, the app adds up to 25% of each category’s time value, based on the recorded tokens and reference prices. Set the hourly value and currency in **Settings → Money and time**.
 
@@ -61,7 +79,7 @@ Open **Overview** and select the help icon next to **Money lost**. Compare the s
 
 A **fix** records one correction. A **skill** is a procedure the assistant can reuse. For example, “The report uses euros” is a correction. “Before sharing a report, check currency, period and totals against the source sheet” is a skill.
 
-Open **Projects → Folders**. Search or filter by tool and check the full path, especially if two folders have the same name. Select **Optimize folder** to add shared notes, project instructions and six built-in skills. Open a new conversation in that folder. Existing conversations may keep the instructions they already loaded.
+Open **Fixes → Folders**. Search or filter by tool and check the full path, especially if two folders have the same name. Select **Optimize folder** to add shared notes, project instructions and six built-in skills. Open a new conversation in that folder. Existing conversations may keep the instructions they already loaded.
 
 For a new project, start a local chat there. After the scan, select **Refresh projects**. To set it up before your first chat, expand **New project or missing from the list?** and choose **Add a project manually**. Confirm the folder that holds your work. The app writes the files there.
 
@@ -91,13 +109,13 @@ Open **Library → Built-in skills** to explore the six skills. Choose **Verify 
 
 **Try a fix.** Suppose a response says an export passed without recording a test. Open the message, review the evidence and generate a fix. Ask the assistant to show the test and result before confirming an export. Save to the project only if this check belongs in other export tasks there. For a one-time instruction, choose **Save for this chat**, then **Copy scope change** or **Save chat Markdown** to take it into the conversation. Memory Check does not post messages for you.
 
-**Apply once.** Select **Apply fixes in bulk** in Projects. Review the paths and changes. You can apply standard fixes, restore previously approved custom instructions in their own folders or do both.
+**Apply once.** Select **Apply fixes in bulk** in **Fixes**. Review the paths and changes. You can apply standard fixes, restore previously approved custom instructions in their own folders or do both.
 
-**Apply after each scan.** Go to **Projects → Set up auto-apply**. Select the standard fixes you want, then choose all eligible folders, specific folders or specific chats. This starts off. When enabled it checks current matches and runs again after scans. All folders includes newly detected projects. The app skips web chats, sub-agents, disconnected projects and chats with a private goal.
+**Apply after each scan.** Go to **Fixes → Set up auto-apply**. Select the standard fixes you want, then choose all eligible folders, specific folders or specific chats. This starts off. When enabled it checks current matches and runs again after scans. All folders includes newly detected projects. The app skips web chats, sub-agents, disconnected projects and chats with a private goal.
 
 **Check the destination.** A selected chat determines which findings can trigger a fix. The fix is saved to that chat’s project and may be used in other chats in the same folder. It can set up shared notes and built-in skills. Auto-apply uses standard instructions and leaves out your personal messages and AI drafts. To keep an instruction private to one chat, use **Set goal** instead.
 
-**Stop auto-apply.** Turn it off in Projects to stop future additions. Open **Library → Saved fixes** to turn off a specific correction. A paused fix stays paused when a later scan finds the same issue.
+**Stop auto-apply.** Turn it off in **Fixes** to stop future additions. Open **Library → Saved fixes** to turn off a specific correction. A paused fix stays paused when a later scan finds the same issue.
 
 **Reuse a custom skill.** Open **Library → My skills → Add to project**, check the content and the full destination path, then choose **Copy and turn on**. The second project gets an independent copy. Later edits stay in their respective projects.
 
@@ -105,11 +123,11 @@ Open **Library → Built-in skills** to explore the six skills. Choose **Verify 
 
 **See the files.** In an optimized folder, `AGENTS.md` and `CLAUDE.md` point to notes, a case index and procedures. These Markdown files are instructions. A separate agent does not start. Codex and Claude Code can read skills from `.agents/skills/` and `.claude/skills/`. Other tools vary in their support for project files. Check changes before committing or sharing a project folder.
 
-**Turn off one item.** Open **Library → Saved fixes** or **Library → My skills**. Use **Turn off** for one item and **Turn on** to restore it. To remove the set from one folder, go to **Projects → View details → Remove project skills**. Chat scanning continues. Check the file list before sharing a project with other people.
+**Turn off one item.** Open **Library → Saved fixes** or **Library → My skills**. Use **Turn off** for one item and **Turn on** to restore it. To remove the set from one folder, go to **Fixes → View details → Remove project skills**. Chat scanning continues. Check the file list before sharing a project with other people.
 
 ### ChatGPT, Claude and other web chats
 
-Open **Projects → Use with web chats**. Use the existing project files or save the Markdown preview. Review the rules, confirmed memory and handoff, plus the case note or playbook for your task. Add those files to ChatGPT project sources, Claude project knowledge or context, or attach them directly to a chat. Copy the setup prompt with your task and ask which rule and file the AI used. Save approved changes back to your project files and replace the old attachments when needed.
+Open **Fixes → Use with web chats**. Use the existing project files or save the Markdown preview. Review the rules, confirmed memory and handoff, plus the case note or playbook for your task. Add those files to ChatGPT project sources, Claude project knowledge or context, or attach them directly to a chat. Copy the setup prompt with your task and ask which rule and file the AI used. Save approved changes back to your project files and replace the old attachments when needed.
 
 ## Upgrade an existing installation
 
