@@ -7,3 +7,5 @@ Offer Windows x64, Mac Apple Silicon, Mac Intel and the available Linux x86-64 p
 The desktop app reads the [v2 manifest with signed update packages](https://raw.githubusercontent.com/eternalTech-ai/memorycheck/main/updates/v2/latest.json). This URL is for the updater and remains compatible with existing installations. Some catalog URLs use the previous repository name for compatibility with installed clients.
 
 Use the [current LTS snapshot](https://raw.githubusercontent.com/eternalTech-ai/memorycheck/main/downloads/current.json) to check the catalog version against the GitHub release. Display one complete release at a time. If either source is still updating, send visitors to the release page. Separate the Windows setup file, the two Mac packages, AppImage and Debian package from updater-only payloads and signature files.
+
+GitHub records a download count for each release asset. This can include upgrades, repeat downloads and tests. It cannot tell you how many people installed the app or how many are active.
