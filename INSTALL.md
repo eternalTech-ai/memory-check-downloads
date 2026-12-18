@@ -28,7 +28,7 @@ On Linux, use the AppImage for in-app updates. Install a new DEB through your sy
 
 ## Get your first results
 
-1. On **Start your first scan**, detected local apps and available website options are preselected. Open **Choose apps** to narrow the list. Choose **Scan and set up browsers** to start, or turn off websites and choose **Connect local apps**. **Enable auto-scan** watches for supported saved histories when none are available yet.
+1. On **Start your first scan**, leave **Apps on this computer** on to find supported saved histories automatically. If you also select **AI websites**, choose **Scan and set up browsers** and follow the extension guide in your browser profile. With websites off, choose **Connect local apps** or **Enable auto-scan**. Use **More options** for individual choices and **Connections** to change them later.
 2. For a smaller trial, choose **Import one file**. Only chats included in that file are imported. A single archive can contain many conversations. For live website capture, follow the [browser guide](BROWSER-CONNECTIONS.md) in the profile where you use AI.
 3. Open **Overview** and check the date range and **AI sources**. Select a problem to see the evidence. In **Live**, choose a recent chat and open **Review fixes** when suggestions are available. **Set goal** keeps the current task separate from other chats in the same folder.
 4. On supported devices, open **Settings → Local AI** for local review. The app downloads the model and runtime after you enable them. Check the download size and model in the app before enabling it. Scanning and the built-in skills work without that download.
@@ -83,11 +83,11 @@ Open **Fixes → Folders**. Search or filter by tool and check the full path, es
 
 For a new project, start a local chat there. After the scan, select **Refresh projects**. To set it up before your first chat, expand **New project or missing from the list?** and choose **Add a project manually**. Confirm the folder that holds your work. The app writes the files there.
 
-Open **Library → Built-in skills** to explore the six skills. Choose **Verify work before saying done** to try a check.
+Open **Library → Built-in skills** to explore the six skills. **Fix templates** starts with a problem and points to a matching skill. **My skills** lists your own instructions. **Saved fixes** lists corrections by folder. If two rows have the same title, check the full path before changing either one.
 
 1. Start a new session in that project. In Codex, select `memory-check-verify-completion` in the skill picker or use `$memory-check-verify-completion` in the CLI or IDE. In Claude Code, use `/memory-check-verify-completion`.
 2. Add your task, for example “Test the export on this version. Show the result and list anything you could not verify.” Ask which file the AI used. Keep each request focused on the relevant guide and case so the tool can read them in full.
-3. Choose **Refresh projects** to check the files again. **Automatic for new chats** or **Project skills installed** describes the files on disk. **Notes seen** means a tool returned notes in a chat. Ask for the file used and the result of the check. Each AI client decides which instructions to read.
+3. Choose **Refresh projects** to check the files again. Installed skills are available to new chats in that folder. Each AI client chooses which instructions to read. Ask it to show the file and the result of the check. For other tools, copy the example directly into a chat.
 
 | Skill | What it helps the AI do |
 | --- | --- |
@@ -115,7 +115,11 @@ Open **Library → Built-in skills** to explore the six skills. Choose **Verify 
 
 **Check the destination.** A selected chat determines which findings can trigger a fix. The fix is saved to that chat’s project and may be used in other chats in the same folder. It can set up shared notes and built-in skills. Auto-apply uses standard instructions and leaves out your personal messages and AI drafts. To keep an instruction private to one chat, use **Set goal** instead.
 
-**Stop auto-apply.** Turn it off in **Fixes** to stop future additions. Open **Library → Saved fixes** to turn off a specific correction. A paused fix stays paused when a later scan finds the same issue.
+**Check later chats.** With auto-apply enabled, open **Similar issues** in **Fixes** once later chats are available. Compare the same type of finding in new chats in the same folder. A recurrence is a reason to check the evidence. A quiet period alone cannot prove that a skill was used.
+
+**Strengthen a fix if it repeats** is optional. When a later chat matches the same automatic fix, Memory Check can add an extra built-in check. Custom and paused fixes stay unchanged.
+
+**Control future saves.** Use **Edit auto-apply → Exclude folders** or **Exclude chats** for exceptions. **Turn off auto-apply** stops future additions. An existing correction stays in its own folder until you turn it off.
 
 **Reuse a custom skill.** Open **Library → My skills → Add to project**, check the content and the full destination path, then choose **Copy and turn on**. The second project gets an independent copy. Later edits stay in their respective projects.
 
@@ -123,7 +127,12 @@ Open **Library → Built-in skills** to explore the six skills. Choose **Verify 
 
 **See the files.** In an optimized folder, `AGENTS.md` and `CLAUDE.md` point to notes, a case index and procedures. These Markdown files are instructions. A separate agent does not start. Codex and Claude Code can read skills from `.agents/skills/` and `.claude/skills/`. Other tools vary in their support for project files. Check changes before committing or sharing a project folder.
 
-**Turn off one item.** Open **Library → Saved fixes** or **Library → My skills**. Use **Turn off** for one item and **Turn on** to restore it. To remove the set from one folder, go to **Fixes → View details → Remove project skills**. Chat scanning continues. Check the file list before sharing a project with other people.
+**Choose what to turn off**
+
+- **Live → Pause for chat** pauses suggestions and new project saves from that conversation. Use **Paused · Resume** to undo it. An AI can still read shared folder files or remember instructions it loaded earlier.
+- **Library → Saved fixes** or **My skills** controls one item in the folder shown. **Turn on** restores it there. A copy in another folder has independent settings.
+- **Fixes → Folders → View details → Turn off folder** removes managed skills and instruction links for that folder. Notes and approved cases remain. Review the path before confirming.
+- **Fixes → Folders → Turn off all skills** lists the affected folders and stops auto-apply. Scans and separate **Rules for all projects** remain available. Turn folders back on individually.
 
 ### ChatGPT, Claude and other web chats
 
@@ -133,7 +142,7 @@ Open **Fixes → Use with web chats**. Use the existing project files or save th
 
 Close Memory Check, then install the download for your computer with the same operating-system account. Open Memory Check again to continue with the existing workspace. An in-place upgrade keeps the workspace, including its saved chats and settings.
 
-From Memory Check 0.15.37 onward, compatible installations check GitHub daily by default while the app runs. Your saved preference is respected. The update button shows when a newer version is ready to download. Choose **Settings → Updates → Check for updates** to check immediately. After the download is verified, confirm installation and restart. You can enable **Download and install automatically** separately.
+From Memory Check 0.15.37 onward, compatible installations check GitHub daily by default while the app runs. Your saved preference is respected. When a newer release is found, the bell changes to a download arrow marked **Update**. You can also choose **Settings → Updates → Check for updates**. Once the verified download says **Ready**, confirm installation and restart. **Download and install automatically** is a separate choice.
 
 If a previous version has automatic checks off, check manually. Version 0.15.8 and other builds using the original updater need one manual upgrade to the current installer. On Linux, use the AppImage for in-app updates or install each DEB through the package manager.
 

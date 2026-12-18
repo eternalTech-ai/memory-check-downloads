@@ -29,7 +29,7 @@ Memory Check analyzes your chats locally. You choose which apps to connect. For 
 
 [Installation and updates](./INSTALL.md) · [Connect browser chats](./BROWSER-CONNECTIONS.md) · [Use project skills](./INSTALL.md#use-project-skills)
 
-1. **Start a scan.** Install Memory Check and open it. Review the preselected apps and websites. For a small trial, select **Import one file** and choose a file with only the chats you want to review.
+1. **Start a scan.** Leave **Apps on this computer** on to find supported saved chats automatically. For **AI websites**, connect the browser extension where available. Use **More options** to narrow the scan or **Import one file** for a trial.
 2. **Follow an issue.** Choose the tool and dates in **Overview**. Select a row under **What keeps going wrong?**. In **Problems**, expand **Cases in your chats** to see the messages. Choose **Live** to open a recent conversation.
 3. **Choose where the correction belongs.** A temporary goal stays with one chat. A project fix helps with a specific mistake. A skill describes a method your AI can reuse.
 
@@ -41,7 +41,9 @@ Memory Check analyzes your chats locally. You choose which apps to connect. For 
 | Create or import a skill | **Library → Create skill** |
 | Apply standard fixes after scans | **Fixes → Set up auto-apply** |
 | Reuse an existing skill in another project | **Library → My skills → Add to project** |
-| Turn off a saved correction | **Library → Saved fixes** |
+| Pause suggestions and new project saves from one conversation | **Live → Pause for chat** |
+| Turn off a saved correction in one folder | **Library → Saved fixes** |
+| Check whether a problem happened again | **Fixes → Similar issues** after new chats are scanned |
 | Manage general rules for Codex and Claude Code | **Settings → Rules for all projects** |
 
 [See examples and learn how to undo a change](./INSTALL.md#where-a-fix-applies) · [Find a missing tool](./INSTALL.md#my-tool-is-missing) · [Update an existing installation](./INSTALL.md#upgrade-an-existing-installation)
@@ -68,8 +70,8 @@ The screenshots and video use example data. Your results depend on the histories
 ## What you can investigate
 
 1. **A claim with a missing source.** The AI names a file, version or figure. Check which evidence Memory Check found in the records you connected before relying on the claim.
-2. **Work reported as done without a matching check.** Review the answer and captured tool activity to see whether a test run or other verification was recorded.
-3. **An instruction you had to repeat.** Go back to the earlier message, see where the rule was repeated, and review suggested fixes in Live.
+2. **Work reported as done.** Open a success claim and compare it with the recorded result. A failed command followed by a claim that the same step succeeded calls for a closer look. Check for a successful retry.
+3. **An instruction you had to repeat.** Compare both messages. If the rule belongs in future chats, save a fix in the right folder. Under **Fixes**, you can choose to add a verification step when the same problem returns.
 
 ## How Memory Check analyses your chats
 
@@ -77,7 +79,7 @@ Memory Check reads the local AI histories, imports and browser captures you choo
 
 **Why can estimates change?** New evidence can clear a finding. Time that you might spend rechecking a reply can affect the high estimate while its review is still open. [Read the estimate guide](./INSTALL.md#how-estimates-change).
 
-The analysis runs on your device. Browser capture can save selected website conversations to the local workspace. Use **Settings → Data and privacy** to see what the app stores and manage retention.
+The analysis runs on your device. Memory Check does not send an active-user counter. GitHub counts downloads, including updates and repeat downloads. Use **Settings → Data and privacy** to see what the app stores and manage retention.
 
 ## Feedback and reports
 

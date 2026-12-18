@@ -10,7 +10,7 @@ Use the [official installer picker](https://eternaltech-ai.github.io/memorycheck
 
 ## Automatic changes to project files
 
-Auto-apply starts off. When you enable it, check the selected projects, chat triggers and standard fixes. Anyone who can access a shared project may see its instructions. A chat trigger limits which findings can cause a write to the project. It does not restrict who can read the resulting file. Turn off auto-apply in **Fixes** to stop future additions and review existing items under **Library → Saved fixes**.
+Auto-apply starts off. Review the folders, chat triggers and built-in fixes you choose. Excluding a chat stops it from triggering new writes. Anyone with access to the project can still read existing files. Optional strengthening adds a built-in check if an automatic fix recurs. Turn off auto-apply in **Fixes** to stop future additions. Review saved items by path in **Library → Saved fixes**.
 
 ## Keep your workspace private
 

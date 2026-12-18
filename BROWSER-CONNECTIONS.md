@@ -23,7 +23,7 @@ The import adds the conversations included in that file. To bring in newer conve
 
 ## Connect once for live chats
 
-1. In Memory Check, open **Browser** or **Connections → Browser chats**. Use **Turn on** beside ChatGPT or any other website you want to capture. One website is enough.
+1. At first launch, **AI websites** starts browser setup. You can also open **Connections → Browser chats** later. Check which sites are allowed and turn off any you want to exclude. Selecting a website still requires a connected browser profile to read chats.
 2. Open **How to connect the extension** and select the browser you use for AI. Use the same profile where you are signed in. If the extensions page does not open, paste the address shown in the app, such as `edge://extensions` for Microsoft Edge.
 3. Turn on **Developer mode**, choose **Load unpacked** and select the folder Memory Check prepared. On Mac, press **Command + Shift + G** in the folder picker, paste the path from Memory Check, press Return and select the folder. If Memory Check is already listed, select **Reload** on its card.
 4. Open or refresh a signed-in chat on one of the sites you turned on. Check the extension status and first saved chat in Memory Check.
