@@ -1,58 +1,58 @@
 {
   "name": "Memory Check",
-  "version": "0.15.40",
-  "tag": "v0.15.40-lts.1",
+  "version": "0.15.41",
+  "tag": "v0.15.41-lts.1",
   "channel": "lts",
   "prerelease": false,
   "os_signed": true,
-  "release_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.40-lts.1",
-  "source_commit": "162537c6c46f32229301a855c11bdb7ce83ee3b6",
-  "application_tree": "eaa8fd5c42abeaad82e8fa1cacb19a9718913305",
+  "release_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/tag/v0.15.41-lts.1",
+  "source_commit": "08a2a021ad0ea3076b06c58e4ccfbe9b14c68bbf",
+  "application_tree": "1a0c2d656ab88336e2f7c09d6b50ab3c84099012",
   "assets": [
     {
-      "name": "Memory.Check_0.15.40_x64-setup.exe",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/Memory.Check_0.15.40_x64-setup.exe",
-      "bytes": 12414424,
-      "sha256": "4ee172ced2bc9dea777438770b6ad52615d9b0c73a297a57bf8104b82eb6cbf1"
+      "name": "Memory.Check_0.15.41_x64-setup.exe",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/Memory.Check_0.15.41_x64-setup.exe",
+      "bytes": 12510568,
+      "sha256": "4618cd5c631cbf4548c34789bb78cf3863080ae823881b1b913b7dd338de8f08"
     },
     {
-      "name": "Memory.Check_0.15.40_aarch64.dmg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/Memory.Check_0.15.40_aarch64.dmg",
-      "bytes": 15735357,
-      "sha256": "e4d8087ed35e05cd97c8c7edb3593920cea6ec2cd8a1399df29f8ab59a2eb29d"
+      "name": "Memory.Check_0.15.41_aarch64.dmg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/Memory.Check_0.15.41_aarch64.dmg",
+      "bytes": 15847837,
+      "sha256": "2aa0bd431294fe0811f122d61ebf39f21e9fb8dc8987f8f91b52444374404d5a"
     },
     {
-      "name": "Memory-Check_0.15.40_apple-silicon.pkg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/Memory-Check_0.15.40_apple-silicon.pkg",
-      "bytes": 14192970,
-      "sha256": "1cfa777cfc89e67085bbe848ec86ffc12a3764b8c308a43c05a379bc22222095"
+      "name": "Memory-Check_0.15.41_apple-silicon.pkg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/Memory-Check_0.15.41_apple-silicon.pkg",
+      "bytes": 14302882,
+      "sha256": "c20b444bcb46c216bee58b3444376d9d4d4a1eebb6112f89ed7592581dc82ef5"
     },
     {
-      "name": "Memory.Check_0.15.40_x64.dmg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/Memory.Check_0.15.40_x64.dmg",
-      "bytes": 17478887,
-      "sha256": "d303195009b354f28b5118be41574fd5c1a3d0bec32c38600da493f1547be636"
+      "name": "Memory.Check_0.15.41_x64.dmg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/Memory.Check_0.15.41_x64.dmg",
+      "bytes": 17604192,
+      "sha256": "f0d8b47f3f7936df4edb09b46a179eecbaf6b6190799e9d123a78b325f0c7faa"
     },
     {
-      "name": "Memory-Check_0.15.40_intel.pkg",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/Memory-Check_0.15.40_intel.pkg",
-      "bytes": 15549672,
-      "sha256": "d92a7a9f75df68f233d35232a80e6c98760f96aa8317bbf47471436303e75944"
+      "name": "Memory-Check_0.15.41_intel.pkg",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/Memory-Check_0.15.41_intel.pkg",
+      "bytes": 15664263,
+      "sha256": "41dceda0ab51ed42e338d409f6ed11c0e95f27abf74c99d1ce488ad6118815b2"
     },
     {
-      "name": "Memory-Check_0.15.40_amd64.AppImage",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/Memory-Check_0.15.40_amd64.AppImage",
-      "bytes": 93186552,
-      "sha256": "0174d3d2634599c67e88ee995b1b16eb6ec3b6a3028ecbb453b81f4e9259b311"
+      "name": "Memory-Check_0.15.41_amd64.AppImage",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/Memory-Check_0.15.41_amd64.AppImage",
+      "bytes": 93284856,
+      "sha256": "1101de5b7bb2ef01a737c434817bc16faaf9d4bd5247e497599081997df3137b"
     },
     {
-      "name": "Memory-Check_0.15.40_amd64.deb",
-      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/Memory-Check_0.15.40_amd64.deb",
-      "bytes": 15735394,
-      "sha256": "331ac392fbadcdd5afc3c42bcc6d4c5703a7676735bdffc2939dfe3ddc2213d4"
+      "name": "Memory-Check_0.15.41_amd64.deb",
+      "url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/Memory-Check_0.15.41_amd64.deb",
+      "bytes": 15842396,
+      "sha256": "68eae21e5e37cf4505fe8c159691cc7f0c3850892a8d0f12922ab7d4b35e4509"
     }
   ],
-  "checksums_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.40-lts.1/SHA256SUMS.txt",
+  "checksums_url": "https://github.com/eternalTech-ai/memory-check-downloads/releases/download/v0.15.41-lts.1/SHA256SUMS.txt",
   "updates_feed_url": "https://raw.githubusercontent.com/eternalTech-ai/memorycheck/main/updates/v2/latest.json",
   "updater": "Install this release manually to move from the legacy updater. Later updates use the v2 feed and its signing key."
 }
